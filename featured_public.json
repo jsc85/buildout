@@ -1,0 +1,42 @@
+{
+ "_note": "Public land always shown with private sites (user). Keys block-lot. Nov 18, 2026: 15801-71, -77.01, -77.02 and -73.01 removed (too thin or leftover pieces between road beds).",
+ "NJ Transit station parking / station-area land": [
+  "21802-1",
+  "21802-4",
+  "21802-5",
+  "21802-6",
+  "20902-88",
+  "6002-3",
+  "6102-2"
+ ],
+ "NJ Transit large vacant land (not right-of-way)": [
+  "8401-5",
+  "6001-39",
+  "21503-44",
+  "21503-35",
+  "21503-36"
+ ],
+ "City land near JCMC and PATH (user)": [
+  "15801-7",
+  "15801-70",
+  "8802-5",
+  "8801-5",
+  "9702-2"
+ ],
+ "Facilities near PATH (user)": [
+  "14001-2",
+  "10103-12"
+ ],
+ "Jersey City Medical Center land being sold (medical-use restriction lifted Sept 2025)": [
+  "15801-4.01",
+  "15801-5"
+ ],
+ "_note_15801_2": "15801-2 (Johnston Ave, NJ Transit) removed Oct 2026: a 1,700 ft x ~140 ft strip following the Hudson-Bergen Light Rail line between Liberty State Park and Jersey Ave stations - rail right-of-way, not a vacant development lot.",
+ "NJ Transit park-and-ride offered to developers (RFQ/P issued Nov 5, 2026)": [
+  "15802-3",
+  "15802-4",
+  "15802-6",
+  "15802-22",
+  "15802-24"
+ ]
+}

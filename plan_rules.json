@@ -1,0 +1,1446 @@
+{
+ "_kinds": "stories: lot area x stories x story rate; stories_by_lot: [[max_lot_sf, stories], ...]; far / far_by_lot: lot area x FAR x floor-area rate; homes_per_acre: acres x homes x tax per new home; capacity: plan's remaining homes spread over developable lots by area; frozen: existing building only; none: no housing / not developable",
+ "Journal Square 2060": {
+  "_source": "Journal Square 2060 Redevelopment Plan, Amendment 17 (base limits, no bonuses)",
+  "Zone 1 - Core": {
+   "kind": "far_by_lot",
+   "table": [
+    [
+     5999,
+     4
+    ],
+    [
+     19999,
+     8
+    ],
+    [
+     29999,
+     16
+    ],
+    [
+     59999,
+     20
+    ],
+    [
+     1000000000000.0,
+     25
+    ]
+   ],
+   "note": "FAR by lot size (Table 7, residential)",
+   "bonus": {
+    "kind": "far_by_lot",
+    "table": [
+     [
+      19999,
+      null
+     ],
+     [
+      29999,
+      21
+     ],
+     [
+      59999,
+      25
+     ],
+     [
+      1000000000000.0,
+      30
+     ]
+    ],
+    "note": "affordable-housing bonus: up to 20 more stories at 5,000 sq ft per affordable unit (counted as about +5 FAR on lots of 20,000 sq ft or more)"
+   }
+  },
+  "Zone 2 - Air Rights": {
+   "kind": "none",
+   "note": "transportation use only"
+  },
+  "Zone 3 - Commercial Center": {
+   "kind": "stories_by_lot",
+   "table": [
+    [
+     2499,
+     3
+    ],
+    [
+     4999,
+     5
+    ],
+    [
+     7499,
+     8
+    ],
+    [
+     9999,
+     10
+    ],
+    [
+     12499,
+     18
+    ],
+    [
+     1000000000000.0,
+     25
+    ]
+   ],
+   "note": "Table 8",
+   "bonus": {
+    "kind": "stories_by_lot",
+    "table": [
+     [
+      9999,
+      null
+     ],
+     [
+      12499,
+      30
+     ],
+     [
+      1000000000000.0,
+      37
+     ]
+    ],
+    "note": "affordable-housing bonus: up to 20 more tower stories on lots of 10,000 sq ft or more (counted as about 12 full-lot stories)"
+   }
+  },
+  "Zone 4 - Neighborhood Mixed Use": {
+   "kind": "stories_by_lot",
+   "table": [
+    [
+     2499,
+     3
+    ],
+    [
+     4999,
+     4
+    ],
+    [
+     7499,
+     5
+    ],
+    [
+     1000000000000.0,
+     6
+    ]
+   ],
+   "note": "Table 10, no corner bonus"
+  },
+  "Zone 5 - Commercial Main Street": {
+   "kind": "stories_by_lot",
+   "table": [
+    [
+     2499,
+     3
+    ],
+    [
+     4999,
+     4
+    ],
+    [
+     7499,
+     5
+    ],
+    [
+     1000000000000.0,
+     6
+    ]
+   ],
+   "note": "Table 12, no corner bonus"
+  },
+  "Zone 6 - Preservation": {
+   "kind": "frozen",
+   "note": "existing height and floor area"
+  },
+  "Zone 7 - Deco": {
+   "kind": "stories",
+   "stories": 8,
+   "note": "8 stories / 85 ft"
+  },
+  "Zone 8 - Bergen Square": {
+   "kind": "stories_by_lot",
+   "table": [
+    [
+     2499,
+     3
+    ],
+    [
+     4999,
+     4
+    ],
+    [
+     1000000000000.0,
+     5
+    ]
+   ],
+   "note": "Zone 8 table"
+  },
+  "Zone 9 - Parks": {
+   "kind": "none",
+   "note": "parks"
+  },
+  "Zone 10": {
+   "kind": "stories_by_lot",
+   "table": [
+    [
+     19999,
+     3
+    ],
+    [
+     1000000000000.0,
+     37
+    ]
+   ],
+   "note": "two towers up to 37 stories; other buildings under 50 ft"
+  },
+  "Zone 11": {
+   "kind": "stories",
+   "stories": 25,
+   "note": "25 stories base (42 with park-dedication bonus)",
+   "bonus": {
+    "kind": "stories",
+    "stories": 42,
+    "note": "42 stories with park-dedication bonus"
+   }
+  },
+  "Zone 12": {
+   "kind": "far",
+   "far": 20,
+   "note": "FAR 20"
+  },
+  "Zone 4a -Community Mixed Use": {
+   "kind": "stories",
+   "stories": 5,
+   "note": "height may not exceed street width (about 5 stories)"
+  }
+ },
+ "Moris Canal": {
+  "_source": "Morris Canal Redevelopment Plan, Amendment 41 (Feb 2025), base limits",
+  "Transit Village": {
+   "kind": "none",
+   "note": "Liberty State Park station park-and-ride; Transit Village rules not yet written, Commuter Parking rules remain in effect"
+  },
+  "TOD West": {
+   "kind": "stories",
+   "stories": 8,
+   "note": "5 to 14 stories by frontage; 8 typical"
+  },
+  "TOD North": {
+   "kind": "stories",
+   "stories": 8,
+   "note": "8 stories / 90 ft"
+  },
+  "TOD South": {
+   "kind": "stories",
+   "stories": 8,
+   "note": "8 stories / 90 ft (4 on Pine St), FAR 6, 30,000 sq ft minimum lot"
+  },
+  "Mixed Use - A": {
+   "kind": "stories",
+   "stories": 4,
+   "note": "45 ft"
+  },
+  "Mixed Use - A or Residential": {
+   "kind": "stories",
+   "stories": 4,
+   "note": "45 ft"
+  },
+  "Mixed Use - B": {
+   "kind": "stories",
+   "stories": 4,
+   "note": "4 stories"
+  },
+  "Mixed Use - C": {
+   "kind": "stories",
+   "stories": 3,
+   "note": "3 stories"
+  },
+  "Mixed Use - D": {
+   "kind": "stories",
+   "stories": 3,
+   "note": "3 stories / 35 ft"
+  },
+  "Mixed Use - E/R": {
+   "kind": "stories",
+   "stories": 5,
+   "note": "5 stories / 55 ft, 80 homes/acre"
+  },
+  "Whitlock Cordage ARD": {
+   "kind": "homes_per_acre",
+   "hpa": 50,
+   "note": "50 homes per acre"
+  },
+  "Residential": {
+   "kind": "stories",
+   "stories": 3,
+   "note": "existing density; R-1 rules on vacant land"
+  },
+  "R2": {
+   "kind": "stories",
+   "stories": 5,
+   "note": "5 stories / 57 ft"
+  },
+  "Berry Lane Park Overlay South": {
+   "kind": "stories",
+   "stories": 8,
+   "note": "7 residential stories over parking"
+  },
+  "Industrial - A": {
+   "kind": "none",
+   "note": "industrial"
+  },
+  "Rail Transportation Corridor": {
+   "kind": "none",
+   "note": "rail corridor"
+  },
+  "Mixed Use - F": {
+   "kind": "stories",
+   "stories": 7,
+   "note": "7 stories / 75 ft, 170 homes/acre (applies only to a designated project)"
+  },
+  "_lot_rules": {
+   "18901-23": {
+    "kind": "homes_per_acre",
+    "hpa": 125,
+    "note": "Berry Lane Park - North zone (Amendment 41): 125 homes/acre over the whole zone, 17 stories / 190 ft, 3-acre minimum; designated redeveloper only (otherwise Industrial). Steel Tech Head House kept; a city recreation center, Woodward St widening and 5% affordable homes are required"
+   },
+   "18901-29": {
+    "kind": "homes_per_acre",
+    "hpa": 125,
+    "note": "Berry Lane Park - North zone (Amendment 41): 125 homes/acre over the whole zone, 17 stories / 190 ft, 3-acre minimum; designated redeveloper only (otherwise Industrial). Steel Tech Head House kept; a city recreation center, Woodward St widening and 5% affordable homes are required"
+   }
+  }
+ },
+ "Newport": {
+  "_source": "Newport Redevelopment Plan, Amendment 5 (Oct 2022)",
+  "Residential Northern": {
+   "kind": "homes_per_acre",
+   "hpa": 200,
+   "note": "200 homes per acre (FAR 10)"
+  },
+  "Residential Southern": {
+   "kind": "homes_per_acre",
+   "hpa": 200,
+   "note": "200 homes per acre (FAR 10)"
+  },
+  "Office Commercial": {
+   "kind": "far",
+   "far": 12,
+   "note": "FAR 12; housing up to the commercial floor area",
+   "hpa_cap": 200
+  },
+  "Community Commercial": {
+   "kind": "far",
+   "far": 7,
+   "note": "FAR 7; housing allowed with other uses",
+   "hpa_cap": 200
+  },
+  "Regional Commercial": {
+   "kind": "far",
+   "far": 7,
+   "no_housing": true,
+   "note": "FAR 7; housing not permitted"
+  },
+  "Waterfront Commercial": {
+   "kind": "far",
+   "far": 4,
+   "note": "FAR 4; housing up to half the floor area",
+   "hpa_cap": 200
+  },
+  "Railroad": {
+   "kind": "none",
+   "note": "rail use only"
+  }
+ },
+ "Liberty Harbor North": {
+  "_source": "Liberty Harbor North Redevelopment Plan, Amendment 17 (Mar 2024): Density Summary (8,536 homes, net FAR 9.72) and Tidewater Basin District table (6,682 homes, net FAR 14.93)",
+  "Main": {
+   "kind": "far",
+   "far": 9.72,
+   "note": "net FAR 9.72 (Density Summary: 8,536 homes, 12.1M sq ft)"
+  },
+  "Tidewater Basin District": {
+   "kind": "far",
+   "far": 14.93,
+   "note": "Tidewater Basin District net FAR 14.93 (6,682 homes, 7.8M sq ft; blocks 18-25)"
+  },
+  "Main gross": {
+   "kind": "far",
+   "far": 5.32,
+   "note": "gross FAR 5.32 on unsubdivided land (net 9.72 after streets and parks; Density Summary)"
+  },
+  "Tidewater gross": {
+   "kind": "far",
+   "far": 8.94,
+   "note": "Tidewater Basin District gross FAR 8.94 on unsubdivided land (net 14.93 after streets and the basin park)"
+  }
+ },
+ "Bayfront I": {
+  "_source": "Bayfront I Redevelopment Plan, amended and restated Feb 2021, Block Development Table",
+  "*": {
+   "kind": "capacity",
+   "homes": 8100,
+   "note": "8,100 homes plan-wide"
+  }
+ },
+ "Canal Crossing": {
+  "_source": "Canal Crossing Redevelopment Plan, Amendment 5 (Oct 2022), Unit Count Summary",
+  "*": {
+   "kind": "capacity",
+   "homes": 7590,
+   "note": "7,590 homes plan-wide"
+  }
+ },
+ "Grand Jersey": {
+  "_source": "Grand Jersey Redevelopment Plan, Amendment 8 (Dec 2022): Unit Count / Development Capacity Summary by plan block (Block Identification Plan)",
+  "_lot_rules": {
+   "15702-10.01": {
+    "kind": "fixed_homes",
+    "homes": 175.0,
+    "note": "plan block 2: 175 homes (Unit Count table), this lot's share about 175"
+   },
+   "15702-2": {
+    "kind": "fixed_homes",
+    "homes": 180.7,
+    "note": "plan block 3: 350 homes (Unit Count table), this lot's share about 181"
+   },
+   "15702-3": {
+    "kind": "fixed_homes",
+    "homes": 62.1,
+    "note": "plan block 3: 350 homes (Unit Count table), this lot's share about 62"
+   },
+   "15702-4": {
+    "kind": "fixed_homes",
+    "homes": 107.2,
+    "note": "plan block 3: 350 homes (Unit Count table), this lot's share about 107"
+   },
+   "15801-3.02": {
+    "kind": "fixed_homes",
+    "homes": 515.0,
+    "note": "plan block 5&6: 515 homes (Unit Count table), this lot's share about 515"
+   },
+   "15801-4.01": {
+    "kind": "fixed_homes",
+    "homes": 1000.0,
+    "note": "plan block 7: 1,000 homes (Unit Count table), this lot's share about 1,000"
+   },
+   "15801-5": {
+    "kind": "fixed_homes",
+    "homes": 700.0,
+    "note": "plan block 8: 700 homes (Unit Count table), this lot's share about 700"
+   },
+   "15801-3.03": {
+    "kind": "fixed_homes",
+    "homes": 653.6,
+    "note": "plan block 10&13: 800 homes (Unit Count table), this lot's share about 654"
+   },
+   "15801-66.01": {
+    "kind": "fixed_homes",
+    "homes": 100.3,
+    "note": "plan block 10&13: 800 homes (Unit Count table), this lot's share about 100"
+   },
+   "15801-3.05": {
+    "kind": "fixed_homes",
+    "homes": 44.5,
+    "note": "plan block 10&13: 800 homes (Unit Count table), this lot's share about 45"
+   },
+   "15801-3.04": {
+    "kind": "fixed_homes",
+    "homes": 1.6,
+    "note": "plan block 10&13: 800 homes (Unit Count table), this lot's share about 2"
+   },
+   "15801-67": {
+    "kind": "fixed_homes",
+    "homes": 60.8,
+    "note": "plan block 12: 315 homes (Unit Count table), this lot's share about 61"
+   },
+   "15801-68": {
+    "kind": "fixed_homes",
+    "homes": 60.7,
+    "note": "plan block 12: 315 homes (Unit Count table), this lot's share about 61"
+   },
+   "15801-69": {
+    "kind": "fixed_homes",
+    "homes": 77.2,
+    "note": "plan block 12: 315 homes (Unit Count table), this lot's share about 77"
+   },
+   "15801-70": {
+    "kind": "fixed_homes",
+    "homes": 89.9,
+    "note": "plan block 12: 315 homes (Unit Count table), this lot's share about 90"
+   },
+   "15801-71": {
+    "kind": "fixed_homes",
+    "homes": 26.5,
+    "note": "plan block 12: 315 homes (Unit Count table), this lot's share about 26"
+   },
+   "15801-78.01": {
+    "kind": "fixed_homes",
+    "homes": 146.6,
+    "note": "plan block 14: 575 homes (Unit Count table), this lot's share about 147"
+   },
+   "15801-78.02": {
+    "kind": "fixed_homes",
+    "homes": 64.4,
+    "note": "plan block 14: 575 homes (Unit Count table), this lot's share about 64"
+   },
+   "15801-79.01": {
+    "kind": "fixed_homes",
+    "homes": 62.2,
+    "note": "plan block 14: 575 homes (Unit Count table), this lot's share about 62"
+   },
+   "15801-80.01": {
+    "kind": "fixed_homes",
+    "homes": 301.8,
+    "note": "plan block 14: 575 homes (Unit Count table), this lot's share about 302"
+   },
+   "15801-76.01": {
+    "kind": "fixed_homes",
+    "homes": 445.7,
+    "note": "plan block 16: 1,150 homes (Unit Count table), this lot's share about 446"
+   },
+   "15801-75.01": {
+    "kind": "fixed_homes",
+    "homes": 35.9,
+    "note": "plan block 16: 1,150 homes (Unit Count table), this lot's share about 36"
+   },
+   "15801-75.02": {
+    "kind": "fixed_homes",
+    "homes": 17.8,
+    "note": "plan block 16: 1,150 homes (Unit Count table), this lot's share about 18"
+   },
+   "15801-74.03": {
+    "kind": "fixed_homes",
+    "homes": 198.7,
+    "note": "plan block 16: 1,150 homes (Unit Count table), this lot's share about 199"
+   },
+   "15801-74.01": {
+    "kind": "fixed_homes",
+    "homes": 451.9,
+    "note": "plan block 16: 1,150 homes (Unit Count table), this lot's share about 452"
+   }
+  },
+  "*": {
+   "kind": "none",
+   "note": "hospital, utility substation, park, greenway or street (plan blocks 1, 4, 15, 17)"
+  }
+ },
+ "M (Medical)": {
+  "_source": "Jersey City Code \u00a7 345-52, Medical zone; senior-housing ban struck down June 5, 2026",
+  "*": {
+   "kind": "stories",
+   "stories": 10,
+   "senior_only": true,
+   "note": "10 stories; housing limited to senior housing and assisted living (city's December 2025 ban struck down in court June 2026)"
+  }
+ },
+ "Laurel Saddlewood": {
+  "_source": "Laurel-Saddlewood Redevelopment Plan, Amendment 1 (Oct 2022): 450 homes/acre on 1.8 acres, FAR 11.75; Lennar's 50-story tower canceled Feb 2022; requires assembling the townhouse block",
+  "_blocks": [
+   "11501"
+  ],
+  "*": {
+   "kind": "capacity",
+   "homes": 810,
+   "note": "810 homes plan-wide (450 per acre); needs the whole townhouse block assembled",
+   "replace_existing": true
+  }
+ },
+ "Harsimus Cove Station": {
+  "_source": "Harsimus Cove Station Redevelopment Plan, Amendment 15",
+  "East Waterfront Dist": {
+   "kind": "far",
+   "far": 8,
+   "note": "FAR 8, 300 homes/acre",
+   "hpa_cap": 300
+  },
+  "West Neighborhood Dist": {
+   "kind": "far",
+   "far": 8,
+   "note": "FAR 8 district-wide, 300 homes/acre",
+   "hpa_cap": 300
+  }
+ },
+ "Powerhouse Arts District": {
+  "_source": "Powerhouse Arts District Redevelopment Plan, Amendment 19",
+  "Rehabilitation Zone": {
+   "kind": "frozen",
+   "note": "new buildings limited to the former industrial building's size"
+  },
+  "Rehabilitation Zone / Arts The": {
+   "kind": "far",
+   "far": 15,
+   "note": "Arts Theater overlay: towers to 300-395 ft on an 80 ft base (about FAR 15)"
+  },
+  "Transition Zone / Arts Theatre": {
+   "kind": "far",
+   "far": 15,
+   "note": "Arts Theater overlay: towers to 300-395 ft on an 80 ft base (about FAR 15)"
+  },
+  "Transition Zone": {
+   "kind": "far",
+   "far": 7,
+   "note": "FAR 7 (8 on block 13002), 90 ft"
+  },
+  "Highrise Zone": {
+   "kind": "far",
+   "far": 10,
+   "note": "FAR 10, 250 ft (FAR 14 with land-donation bonus)",
+   "bonus": {
+    "kind": "far",
+    "far": 14,
+    "note": "FAR 14 with land-donation bonus"
+   }
+  },
+  "Arts Residence": {
+   "kind": "far",
+   "far": 15,
+   "note": "FAR 15, up to 550 ft"
+  },
+  "Southern Edge Transition Zone": {
+   "kind": "far",
+   "far": 8,
+   "note": "FAR 8, 125 ft"
+  },
+  "Public Park": {
+   "kind": "none",
+   "note": "park"
+  }
+ },
+ "Exchange Place North": {
+  "_source": "Exchange Place North Redevelopment Plan, Amendment 16 (Jun 2024)",
+  "River View District": {
+   "kind": "far",
+   "far": 10,
+   "note": "FAR 10, up to 500 ft"
+  },
+  "City View District": {
+   "kind": "far",
+   "far": 12,
+   "note": "FAR 12, 50 stories"
+  },
+  "Harborside District": {
+   "kind": "far",
+   "far": 7.5,
+   "note": "FAR 7.5, 8 stories plus 4-story additions"
+  },
+  "Harborside West District": {
+   "kind": "far",
+   "far": 15,
+   "note": "FAR 15, 50 stories"
+  },
+  "_lot_rules": {
+   "11614-1": {
+    "kind": "fixed",
+    "homes": 2055,
+    "tax_per_home": 7300,
+    "note": "310 Washington St (Esen / Evergreen, KPF): 2,055 apartments in three towers of 52, 50 and 57 stories, plus 97,000 sq ft of office, which the developer says complies with current zoning and needs no PILOT or abatement; approved by the Planning Board in November 2026; developer expects more than $15M a year in taxes at buildout, used here ($7,300 per home); phase 1 (625 homes) hoped to start 2027",
+    "rate_basis": "developer's projected taxes at buildout ($15M+ a year)"
+   }
+  }
+ },
+ "Jersey Avenue Tenth Street": {
+  "_source": "Jersey Avenue Tenth Street Redevelopment Plan, Amendment 3",
+  "Medium Rise District": {
+   "kind": "homes_per_acre",
+   "hpa": 50,
+   "note": "50 homes/acre, 75 ft, FAR 3.5",
+   "bonus": {
+    "kind": "homes_per_acre",
+    "hpa": 80,
+    "note": "+30 homes/acre residential density bonus (purchased)"
+   }
+  },
+  "Transition District": {
+   "kind": "homes_per_acre",
+   "hpa": 50,
+   "note": "50 homes/acre, 45 ft, FAR 2.4",
+   "bonus": {
+    "kind": "homes_per_acre",
+    "hpa": 80,
+    "note": "+30 homes/acre residential density bonus (purchased)"
+   }
+  },
+  "Commercial Strip District": {
+   "kind": "far",
+   "far": 2.5,
+   "no_housing": true,
+   "note": "FAR 2.5; housing not permitted"
+  }
+ },
+ "Jersey Avenue Light Rail": {
+  "_source": "Jersey Avenue Light Rail Redevelopment Plan, Amendment 6 (May 2021), base limits",
+  "High Rise District": {
+   "kind": "far",
+   "far": 5,
+   "note": "FAR 5, 110 ft (12-18 stories with bonuses)",
+   "bonus": {
+    "kind": "stories_by_lot",
+    "table": [
+     [
+      3999,
+      null
+     ],
+     [
+      14999,
+      12
+     ],
+     [
+      1000000000000.0,
+      14
+     ]
+    ],
+    "note": "Bonus B: 12 stories (4,000-14,999 sf), 14 stories (15,000+ sf)"
+   }
+  },
+  "Neighborhood District": {
+   "kind": "homes_per_acre",
+   "hpa": 50,
+   "note": "50 homes/acre, 75 ft, FAR 3.5",
+   "bonus": {
+    "kind": "stories_by_lot",
+    "table": [
+     [
+      3999,
+      null
+     ],
+     [
+      14999,
+      12
+     ],
+     [
+      1000000000000.0,
+      14
+     ]
+    ],
+    "note": "Bonus B: 12 stories (4,000-14,999 sf), 14 stories (15,000+ sf)"
+   }
+  },
+  "Commercial Strip District": {
+   "kind": "far",
+   "far": 2.5,
+   "no_housing": true,
+   "note": "FAR 2.5; housing not permitted"
+  }
+ },
+ "Jersey Avenue Park": {
+  "_source": "Jersey Avenue Park Redevelopment Plan, Amendment 11 (May 2019)",
+  "Medium Rise District": {
+   "kind": "homes_per_acre",
+   "hpa": 50,
+   "note": "50 homes/acre, 75 ft, FAR 3.5",
+   "bonus": {
+    "kind": "homes_per_acre",
+    "hpa": 80,
+    "note": "+30 homes/acre residential density bonus (purchased)"
+   }
+  },
+  "Mixed Use District": {
+   "kind": "homes_per_acre",
+   "hpa": 90,
+   "note": "90 homes per gross acre",
+   "bonus": {
+    "kind": "homes_per_acre",
+    "hpa": 120,
+    "note": "+30 homes/acre residential density bonus (purchased)"
+   }
+  },
+  "Commercial Strip": {
+   "kind": "far",
+   "far": 2.5,
+   "no_housing": true,
+   "note": "FAR 2.5; housing not permitted"
+  },
+  "Emerson District": {
+   "kind": "frozen",
+   "note": "adaptive reuse of the existing 5-story building"
+  }
+ },
+ "Route 440 - Culver": {
+  "_source": "Route 440-Culver Redevelopment Plan (2017), Zone Map",
+  "High-Rise": {
+   "kind": "far",
+   "far": 7.7,
+   "note": "FAR 7.7, 8 to 12 stories"
+  },
+  "Mid-Rise B": {
+   "kind": "far",
+   "far": 5.5,
+   "note": "FAR 5.5, 5 to 8 stories"
+  },
+  "Mid-Rise A": {
+   "kind": "far",
+   "far": 4,
+   "note": "FAR 4, 4 to 6 stories"
+  },
+  "_lot_rules": {
+   "21701-13.01": {
+    "kind": "fixed_homes",
+    "homes": 2697.0,
+    "note": "Westview site (80 Water St / 39 Mallory Ave, former Cookson Electronics, about 8.3 acres in the High-Rise and Mid-Rise B districts): the plan allows the 3,079-home, up-to-55-story version as of right (Planning Board case P21-007 listed no variances); its subdivision was denied in 2022 (upheld on appeal) and a revised plan went to the JCRA in Oct 2026, so 3,079 homes split by lot area, no affordable set-aside or PILOT assumed; this lot's share about 2697"
+   },
+   "21701-1": {
+    "kind": "fixed_homes",
+    "homes": 382.0,
+    "note": "Westview site (80 Water St / 39 Mallory Ave, former Cookson Electronics, about 8.3 acres in the High-Rise and Mid-Rise B districts): the plan allows the 3,079-home, up-to-55-story version as of right (Planning Board case P21-007 listed no variances); its subdivision was denied in 2022 (upheld on appeal) and a revised plan went to the JCRA in Oct 2026, so 3,079 homes split by lot area, no affordable set-aside or PILOT assumed; this lot's share about 382"
+   }
+  }
+ },
+ "Colgate": {
+  "_source": "Colgate Redevelopment Plan, Amendment 18 (May 2019)",
+  "Mixed Use": {
+   "kind": "far",
+   "far": 12,
+   "note": "average FAR 12"
+  },
+  "Esplanade District": {
+   "kind": "far",
+   "far": 7,
+   "note": "average FAR 7, 145 ft, up to 325 homes/acre per block",
+   "hpa_cap": 325
+  },
+  "Greene Street Res": {
+   "kind": "homes_per_acre",
+   "hpa": 90,
+   "note": "90 homes/acre, 70 ft"
+  },
+  "Canal Basin": {
+   "kind": "far",
+   "far": 5.5,
+   "note": "FAR 5.5 (3 on some lots), 200 homes/acre",
+   "hpa_cap": 200
+  },
+  "Waterfront Recreation": {
+   "kind": "none",
+   "note": "waterfront recreation"
+  }
+ },
+ "Montgomery Gateway": {
+  "_source": "Montgomery Gateway Redevelopment Plan, Amendment 17 (Oct 2022)",
+  "Residential New Construction": {
+   "kind": "homes_per_acre",
+   "hpa": 40,
+   "note": "about 40 homes/acre (35-75 by site), 4 stories"
+  },
+  "Residential Rehab": {
+   "kind": "stories",
+   "stories": 5,
+   "note": "5 stories; historic district rules where they apply"
+  },
+  "Commercial Reuse": {
+   "kind": "stories",
+   "stories": 4,
+   "note": "4 stories / 55 ft"
+  },
+  "Community Commercial": {
+   "kind": "stories",
+   "stories": 2,
+   "no_housing": true,
+   "note": "30 ft, 25% building coverage; commercial only"
+  },
+  "Public": {
+   "kind": "none",
+   "note": "public use"
+  },
+  "Adaptive Reuse": {
+   "kind": "frozen",
+   "note": "St. Bridget's: existing height"
+  }
+ },
+ "Liberty Harbor": {
+  "_source": "Liberty Harbor Redevelopment Plan, Amendment 18 (Oct 2022), districts from city GIS; Park district applied, other districts kept as estimates",
+  "_partial": true,
+  "Park": {
+   "kind": "none",
+   "note": "park (Liberty State Park and related state land)"
+  },
+  "_lot_rules": {
+   "21504-4.03": {
+    "kind": "none",
+    "note": "SciTech Scity campus (Science and Technology District): its 500-home residential phase, Aviva at 189 Phillip St, is built; the remaining parcels are the Edge Works incubator, Liberty Science High School, the 5-acre park and a non-residential second phase"
+   },
+   "21504-4.05": {
+    "kind": "none",
+    "note": "SciTech Scity campus (Science and Technology District): its 500-home residential phase, Aviva at 189 Phillip St, is built; the remaining parcels are the Edge Works incubator, Liberty Science High School, the 5-acre park and a non-residential second phase"
+   },
+   "21504-4.06": {
+    "kind": "none",
+    "note": "SciTech Scity campus (Science and Technology District): its 500-home residential phase, Aviva at 189 Phillip St, is built; the remaining parcels are the Edge Works incubator, Liberty Science High School, the 5-acre park and a non-residential second phase"
+   }
+  }
+ },
+ "Caven Point": {
+  "_source": "Caven Point Redevelopment Plan as amended June 2026; Planning Board approved 168 Pulte townhomes at 200 Chapel Ave (June 16, 2026), lawsuits pending",
+  "_lot_rules": {
+   "27503-15": {
+    "kind": "fixed",
+    "homes": 168,
+    "tax_per_home": 15373,
+    "note": "168 townhomes approved June 2026 (site allows up to 512); valued at $15,373 a year each, the median for new 3+ story homes in the Greenville area"
+   }
+  },
+  "*": {
+   "kind": "none",
+   "note": "golf course, Port Libert\u00e9 common land, federal and state land, or already built"
+  }
+ },
+ "Jackson Hill": {
+  "_source": "Jackson Hill Redevelopment Plan, Amendment 3 (July 15, 2026, Ord. 26-049)",
+  "_partial": true,
+  "Neighborhood Mixed Use": {
+   "kind": "stories_by_lot",
+   "table": [
+    [
+     3999,
+     4
+    ],
+    [
+     8999,
+     5
+    ],
+    [
+     19999,
+     6
+    ],
+    [
+     1000000000000.0,
+     8
+    ]
+   ],
+   "note": "Zone 1 graduated heights by lot size: 4 stories under 4,000 sq ft, 5 to 8,999, 6 to 19,999, 8 above (Table 1.1); near light rail see transit table"
+  },
+  "Historic Neighborhood Mixed Use": {
+   "kind": "frozen",
+   "note": "Zone 2: existing building envelope; vertical additions only to the height of adjacent buildings"
+  },
+  "HUB": {
+   "kind": "homes_per_acre",
+   "hpa": 110,
+   "note": "Zone 3 Hub: up to 12 stories with 16-ft access ways, but towers above the 5th floor are limited to a 130-ft diagonal and 15,000 sq ft of open space is required; the envelope works out to about 110 homes/acre (Table 3.1)"
+  },
+  "Residential": {
+   "kind": "frozen",
+   "note": "Zone 4: existing building envelope; rear additions only"
+  },
+  "Park / Open Space": {
+   "kind": "none",
+   "note": "Zone 5 park / open space"
+  }
+ },
+ "Montgomery Street": {
+  "_source": "Montgomery Street Redevelopment Plan (1976, amended through Ord. 15-022, March 2015)",
+  "_partial": true,
+  "Residential - A": {
+   "kind": "homes_per_acre",
+   "hpa": 40,
+   "note": "Residential-A: 40 homes/acre, 4 stories / 40 ft"
+  },
+  "Residential - B": {
+   "kind": "homes_per_acre",
+   "hpa": 36,
+   "note": "Residential-B: 36 homes/acre, 3 stories / 35 ft"
+  },
+  "Mixed Use": {
+   "kind": "homes_per_acre",
+   "hpa": 110,
+   "note": "Mixed Use: 110 homes/acre, 6 stories / 75 ft, retail on Montgomery St"
+  },
+  "Industrial / Commercial": {
+   "kind": "frozen",
+   "note": "industrial (40 ft) and neighborhood shopping center (40 ft); housing not permitted"
+  },
+  "Education": {
+   "kind": "none",
+   "note": "vocational school site"
+  }
+ },
+ "Newark Avenue Downtown": {
+  "_source": "Newark Avenue Downtown Redevelopment Plan, Amendment 3 (May 2019)",
+  "*": {
+   "kind": "stories",
+   "stories": 4,
+   "note": "4 stories / 48 ft as of right (Neighborhood Commercial standards)",
+   "bonus": {
+    "kind": "stories",
+    "stories": 6,
+    "note": "rehabilitation / infill bonus: 5 to 8 stories by sub-district (Maps 2 and 5); 6 used as typical"
+   }
+  }
+ },
+ "Sixth Street Embankment": {
+  "_source": "Sixth Street Embankment Redevelopment Plan (Nov 28, 2022): Zone 1 embankment blocks dedicated to the city as park and trail; Zone 2 one mid-rise project on plan Block 7",
+  "_lot_rules": {
+   "9804-1": {
+    "kind": "far",
+    "far": 2.6,
+    "note": "Zone 2 (plan Block 7): one 6-story / 72 ft project on new Lot 2.1; the rest of Block 7 is dedicated as park, so about FAR 2.6 over today's lots"
+   },
+   "9804-2": {
+    "kind": "far",
+    "far": 2.6,
+    "note": "Zone 2 (plan Block 7): one 6-story / 72 ft project on new Lot 2.1; the rest of Block 7 is dedicated as park, so about FAR 2.6 over today's lots"
+   },
+   "9804-3": {
+    "kind": "far",
+    "far": 2.6,
+    "note": "Zone 2 (plan Block 7): one 6-story / 72 ft project on new Lot 2.1; the rest of Block 7 is dedicated as park, so about FAR 2.6 over today's lots"
+   },
+   "9804-4": {
+    "kind": "far",
+    "far": 2.6,
+    "note": "Zone 2 (plan Block 7): one 6-story / 72 ft project on new Lot 2.1; the rest of Block 7 is dedicated as park, so about FAR 2.6 over today's lots"
+   },
+   "9804-5": {
+    "kind": "far",
+    "far": 2.6,
+    "note": "Zone 2 (plan Block 7): one 6-story / 72 ft project on new Lot 2.1; the rest of Block 7 is dedicated as park, so about FAR 2.6 over today's lots"
+   },
+   "9804-6": {
+    "kind": "far",
+    "far": 2.6,
+    "note": "Zone 2 (plan Block 7): one 6-story / 72 ft project on new Lot 2.1; the rest of Block 7 is dedicated as park, so about FAR 2.6 over today's lots"
+   },
+   "9804-7": {
+    "kind": "far",
+    "far": 2.6,
+    "note": "Zone 2 (plan Block 7): one 6-story / 72 ft project on new Lot 2.1; the rest of Block 7 is dedicated as park, so about FAR 2.6 over today's lots"
+   },
+   "9804-8": {
+    "kind": "far",
+    "far": 2.6,
+    "note": "Zone 2 (plan Block 7): one 6-story / 72 ft project on new Lot 2.1; the rest of Block 7 is dedicated as park, so about FAR 2.6 over today's lots"
+   }
+  },
+  "*": {
+   "kind": "none",
+   "note": "Zone 1: Harsimus Branch embankment, to be dedicated to the city as park and trail"
+  }
+ },
+ "Holland Tunnel": {
+  "_source": "Holland Tunnel Redevelopment Plan (1958, amended 1978 and 1996)",
+  "*": {
+   "kind": "frozen",
+   "note": "light industrial and general commercial only (6 to 11 stories by parcel); housing not permitted"
+  }
+ },
+ "Tidewater": {
+  "_source": "Tidewater Basin Redevelopment Plan, Amendment 11 (Sept 2022)",
+  "_partial": true,
+  "Legacy": {
+   "kind": "frozen",
+   "note": "Legacy District: the approved 324-home complex (Block 14405) is the maximum"
+  },
+  "Portside": {
+   "kind": "frozen",
+   "note": "Portside District: the approved 527-home Portside Towers is the maximum"
+  },
+  "Waterfront": {
+   "kind": "homes_per_acre",
+   "hpa": 75,
+   "note": "Waterfront District: 75 homes/acre, 6 stories (4 on Block 14204)",
+   "bonus": {
+    "kind": "homes_per_acre",
+    "hpa": 175,
+    "note": "community-benefit parking and green-building bonus: up to 175 homes/acre"
+   }
+  },
+  "Historic Buffer": {
+   "kind": "homes_per_acre",
+   "hpa": 55,
+   "note": "Historic Buffer District: 55 homes/acre, 4 stories / 45 ft"
+  },
+  "Grand and Marin": {
+   "kind": "stories",
+   "stories": 4,
+   "note": "Grand and Marin District: athletic fields and open space, residential above the ground floor, 4 stories / 45 ft"
+  },
+  "Mixed Use": {
+   "kind": "stories",
+   "stories": 7,
+   "note": "Mixed Use District: 7 stories / 83 ft",
+   "bonus": {
+    "kind": "stories",
+    "stories": 15,
+    "note": "plaza and open-space bonus: 15 stories / 175 ft"
+   }
+  },
+  "_lot_rules": {
+   "14205-14.04": {
+    "kind": "none",
+    "note": "St. Peter's athletic fields (Grand and Marin District: fields and open space)"
+   },
+   "14205-10.01": {
+    "kind": "stories",
+    "stories": 4,
+    "note": "Grand and Marin District, 4 stories; Inclusionary Housing Overlay lots",
+    "bonus": {
+     "kind": "far",
+     "far": 12,
+     "note": "Inclusionary Housing Overlay (consolidated 30,000+ sq ft site): 6-story base plus two towers at FAR 9.5, 15% affordable"
+    }
+   },
+   "14205-12": {
+    "kind": "stories",
+    "stories": 4,
+    "note": "Grand and Marin District, 4 stories; Inclusionary Housing Overlay lots",
+    "bonus": {
+     "kind": "far",
+     "far": 12,
+     "note": "Inclusionary Housing Overlay (consolidated 30,000+ sq ft site): 6-story base plus two towers at FAR 9.5, 15% affordable"
+    }
+   },
+   "14205-13": {
+    "kind": "stories",
+    "stories": 4,
+    "note": "Grand and Marin District, 4 stories; Inclusionary Housing Overlay lots",
+    "bonus": {
+     "kind": "far",
+     "far": 12,
+     "note": "Inclusionary Housing Overlay (consolidated 30,000+ sq ft site): 6-story base plus two towers at FAR 9.5, 15% affordable"
+    }
+   }
+  }
+ },
+ "Gregory Park": {
+  "_source": "Gregory Park Redevelopment Plan, Amendment 7 (May 2019)",
+  "_lot_rules": {
+   "13103-1": {
+    "kind": "homes_per_acre",
+    "hpa": 175,
+    "note": "175 homes/acre south of Montgomery St, 25 stories"
+   },
+   "13103-2": {
+    "kind": "homes_per_acre",
+    "hpa": 175,
+    "note": "175 homes/acre south of Montgomery St, 25 stories"
+   }
+  },
+  "*": {
+   "kind": "homes_per_acre",
+   "hpa": 150,
+   "note": "150 homes/acre north of Montgomery St, 25 stories"
+  }
+ },
+ "Morgan Grove Marin": {
+  "_source": "Morgan Grove Marin Redevelopment Plan, Amendment 9 (Oct 2022)",
+  "_lot_rules": {
+   "11508-2": {
+    "kind": "homes_per_acre",
+    "hpa": 165,
+    "note": "165 homes/acre for a lot of this size (density table; 15,000+ sq ft: 180 on Block 11507, 165 on Block 11508); 4 stories on Grove St"
+   },
+   "11508-15": {
+    "kind": "homes_per_acre",
+    "hpa": 90,
+    "note": "90 homes/acre for a lot of this size (density table; 15,000+ sq ft: 180 on Block 11507, 165 on Block 11508); 4 stories on Grove St"
+   },
+   "11508-20": {
+    "kind": "homes_per_acre",
+    "hpa": 75,
+    "note": "75 homes/acre for a lot of this size (density table; 15,000+ sq ft: 180 on Block 11507, 165 on Block 11508); 4 stories on Grove St"
+   },
+   "11508-1": {
+    "kind": "homes_per_acre",
+    "hpa": 75,
+    "note": "75 homes/acre for a lot of this size (density table; 15,000+ sq ft: 180 on Block 11507, 165 on Block 11508); 4 stories on Grove St"
+   },
+   "11508-12": {
+    "kind": "homes_per_acre",
+    "hpa": 55,
+    "note": "55 homes/acre for a lot of this size (density table; 15,000+ sq ft: 180 on Block 11507, 165 on Block 11508); 4 stories on Grove St"
+   },
+   "11508-11": {
+    "kind": "homes_per_acre",
+    "hpa": 55,
+    "note": "55 homes/acre for a lot of this size (density table; 15,000+ sq ft: 180 on Block 11507, 165 on Block 11508); 4 stories on Grove St"
+   },
+   "11508-13": {
+    "kind": "homes_per_acre",
+    "hpa": 55,
+    "note": "55 homes/acre for a lot of this size (density table; 15,000+ sq ft: 180 on Block 11507, 165 on Block 11508); 4 stories on Grove St"
+   },
+   "11508-16": {
+    "kind": "homes_per_acre",
+    "hpa": 75,
+    "note": "75 homes/acre for a lot of this size (density table; 15,000+ sq ft: 180 on Block 11507, 165 on Block 11508); 4 stories on Grove St"
+   },
+   "11507-3": {
+    "kind": "homes_per_acre",
+    "hpa": 55,
+    "note": "55 homes/acre for a lot of this size (density table; 15,000+ sq ft: 180 on Block 11507, 165 on Block 11508); 4 stories on Grove St"
+   },
+   "11507-2": {
+    "kind": "homes_per_acre",
+    "hpa": 75,
+    "note": "75 homes/acre for a lot of this size (density table; 15,000+ sq ft: 180 on Block 11507, 165 on Block 11508); 4 stories on Grove St"
+   },
+   "11507-25": {
+    "kind": "homes_per_acre",
+    "hpa": 55,
+    "note": "55 homes/acre for a lot of this size (density table; 15,000+ sq ft: 180 on Block 11507, 165 on Block 11508); 4 stories on Grove St"
+   },
+   "11508-14": {
+    "kind": "homes_per_acre",
+    "hpa": 55,
+    "note": "55 homes/acre for a lot of this size (density table; 15,000+ sq ft: 180 on Block 11507, 165 on Block 11508); 4 stories on Grove St"
+   },
+   "11507-27": {
+    "kind": "homes_per_acre",
+    "hpa": 75,
+    "note": "75 homes/acre for a lot of this size (density table; 15,000+ sq ft: 180 on Block 11507, 165 on Block 11508); 4 stories on Grove St"
+   },
+   "11507-26": {
+    "kind": "homes_per_acre",
+    "hpa": 55,
+    "note": "55 homes/acre for a lot of this size (density table; 15,000+ sq ft: 180 on Block 11507, 165 on Block 11508); 4 stories on Grove St"
+   },
+   "11508-3.01": {
+    "kind": "homes_per_acre",
+    "hpa": 165,
+    "note": "165 homes/acre for a lot of this size (density table; 15,000+ sq ft: 180 on Block 11507, 165 on Block 11508); 4 stories on Grove St"
+   },
+   "11507-6.01": {
+    "kind": "homes_per_acre",
+    "hpa": 180,
+    "note": "180 homes/acre for a lot of this size (density table; 15,000+ sq ft: 180 on Block 11507, 165 on Block 11508); 4 stories on Grove St"
+   }
+  },
+  "*": {
+   "kind": "homes_per_acre",
+   "hpa": 75,
+   "note": "density by lot size"
+  }
+ },
+ "The Beacon": {
+  "_source": "The Beacon Redevelopment Plan, Amendment 4 (Oct 2022)",
+  "*": {
+   "kind": "stories",
+   "stories": 6,
+   "note": "6 stories / 65 ft outside the historic Medical Center complex; historic buildings may not grow"
+  }
+ },
+ "Water Street": {
+  "_source": "Water Street Redevelopment Plan, Amendment 9 (April 2022)",
+  "_lot_rules": {
+   "21802-2": {
+    "kind": "homes_per_acre",
+    "hpa": 60,
+    "note": "Transit Oriented Development zone (West Side Ave light rail): 60 homes/acre, 75 ft"
+   },
+   "21802-31": {
+    "kind": "homes_per_acre",
+    "hpa": 60,
+    "note": "Transit Oriented Development zone (West Side Ave light rail): 60 homes/acre, 75 ft"
+   },
+   "21802-1": {
+    "kind": "homes_per_acre",
+    "hpa": 60,
+    "note": "Transit Oriented Development zone (West Side Ave light rail): 60 homes/acre, 75 ft"
+   },
+   "21802-32": {
+    "kind": "homes_per_acre",
+    "hpa": 60,
+    "note": "Transit Oriented Development zone (West Side Ave light rail): 60 homes/acre, 75 ft"
+   },
+   "20701-1": {
+    "kind": "far",
+    "far": 7.7,
+    "note": "Highway Mixed-Use zone along Route 440: FAR 7.7, up to 12 stories"
+   },
+   "21802-29": {
+    "kind": "homes_per_acre",
+    "hpa": 60,
+    "note": "Transit Oriented Development zone (West Side Ave light rail): 60 homes/acre, 75 ft"
+   },
+   "21802-33": {
+    "kind": "homes_per_acre",
+    "hpa": 60,
+    "note": "Transit Oriented Development zone (West Side Ave light rail): 60 homes/acre, 75 ft"
+   },
+   "21802-8": {
+    "kind": "homes_per_acre",
+    "hpa": 60,
+    "note": "Transit Oriented Development zone (West Side Ave light rail): 60 homes/acre, 75 ft"
+   },
+   "21802-7": {
+    "kind": "homes_per_acre",
+    "hpa": 60,
+    "note": "Transit Oriented Development zone (West Side Ave light rail): 60 homes/acre, 75 ft"
+   },
+   "21802-30": {
+    "kind": "homes_per_acre",
+    "hpa": 60,
+    "note": "Transit Oriented Development zone (West Side Ave light rail): 60 homes/acre, 75 ft"
+   },
+   "20701-2": {
+    "kind": "far",
+    "far": 7.7,
+    "note": "Highway Mixed-Use zone along Route 440: FAR 7.7, up to 12 stories"
+   },
+   "20701-4": {
+    "kind": "far",
+    "far": 7.7,
+    "note": "Highway Mixed-Use zone along Route 440: FAR 7.7, up to 12 stories"
+   },
+   "21802-3": {
+    "kind": "homes_per_acre",
+    "hpa": 60,
+    "note": "Transit Oriented Development zone (West Side Ave light rail): 60 homes/acre, 75 ft"
+   },
+   "20701-6": {
+    "kind": "far",
+    "far": 7.7,
+    "note": "Highway Mixed-Use zone along Route 440: FAR 7.7, up to 12 stories"
+   },
+   "20701-5": {
+    "kind": "far",
+    "far": 7.7,
+    "note": "Highway Mixed-Use zone along Route 440: FAR 7.7, up to 12 stories"
+   },
+   "21802-6": {
+    "kind": "homes_per_acre",
+    "hpa": 60,
+    "note": "Transit Oriented Development zone (West Side Ave light rail): 60 homes/acre, 75 ft"
+   },
+   "20701-3": {
+    "kind": "far",
+    "far": 7.7,
+    "note": "Highway Mixed-Use zone along Route 440: FAR 7.7, up to 12 stories"
+   },
+   "21802-4": {
+    "kind": "homes_per_acre",
+    "hpa": 60,
+    "note": "Transit Oriented Development zone (West Side Ave light rail): 60 homes/acre, 75 ft"
+   },
+   "21802-5": {
+    "kind": "homes_per_acre",
+    "hpa": 60,
+    "note": "Transit Oriented Development zone (West Side Ave light rail): 60 homes/acre, 75 ft"
+   }
+  },
+  "*": {
+   "kind": "homes_per_acre",
+   "hpa": 55,
+   "note": "Mixed Use Residential zone: 55 homes/acre mid-rise, 7 stories",
+   "bonus": {
+    "kind": "homes_per_acre",
+    "hpa": 100,
+    "note": "affordable-housing bonus: up to 100 homes/acre"
+   }
+  }
+ },
+ "Garfield Avenue": {
+  "_source": "Garfield Avenue Redevelopment Plan, Amendment 2 (Oct 2022)",
+  "_partial": true,
+  "Residential District": {
+   "kind": "stories",
+   "stories": 5,
+   "note": "Residential District: 5 stories / 55 ft",
+   "bonus": {
+    "kind": "stories",
+    "stories": 6,
+    "note": "plaza and affordable-housing bonus: 6 stories / 66 ft"
+   }
+  },
+  "Adaptive Reuse District": {
+   "kind": "frozen",
+   "note": "Adaptive Reuse District: existing buildings preserved (vertical additions up to 2 stories)"
+  }
+ },
+ "Bates Street": {
+  "_source": "Bates Street Redevelopment Plan, Amendment 7",
+  "_partial": true,
+  "Mixed Use District": {
+   "kind": "homes_per_acre",
+   "hpa": 60,
+   "note": "Mixed Use District: 60 homes/acre, 4 stories",
+   "bonus": {
+    "kind": "homes_per_acre",
+    "hpa": 150,
+    "note": "density bonus: up to 150 homes/acre, 5 to 10 stories by bonus height area"
+   }
+  },
+  "Commercial": {
+   "kind": "frozen",
+   "note": "Commercial / Automotive District: service stations only"
+  },
+  "Open Space": {
+   "kind": "none",
+   "note": "parks / open space"
+  }
+ },
+ "Green Villa": {
+  "_source": "Green Villa Redevelopment Plan (adopted June 14, 2023)",
+  "_partial": true,
+  "Zone A": {
+   "kind": "stories",
+   "stories": 3,
+   "note": "Zone A: R-1 bulk standards (3 stories), 73 homes/acre"
+  },
+  "Zone B": {
+   "kind": "stories",
+   "stories": 4,
+   "note": "Zone B: RC-3 standards (4 stories)"
+  },
+  "Zone C": {
+   "kind": "stories",
+   "stories": 5,
+   "note": "Zone C: R-3 standards",
+   "bonus": {
+    "kind": "far",
+    "far": 8.9,
+    "note": "Affordable Housing / Transit overlay on the consolidated site by the West Side Ave station: FAR 8.9, 16 stories"
+   }
+  }
+ },
+ "Enos Jones": {
+  "_source": "Enos Jones Redevelopment Plan, Amendment 2 (Oct 2022)",
+  "_partial": true,
+  "Townhouse Transition Zone": {
+   "kind": "homes_per_acre",
+   "hpa": 80,
+   "note": "Townhouse Transition Zone: 80 homes/acre, 4 stories"
+  },
+  "Midrise Transition Zone": {
+   "kind": "stories_by_lot",
+   "table": [
+    [
+     4999,
+     4
+    ],
+    [
+     1000000000000.0,
+     5
+    ]
+   ],
+   "note": "Mid-Rise Transition Zone: 4 stories under 5,000 sq ft, 5 above",
+   "bonus": {
+    "kind": "stories",
+    "stories": 6,
+    "note": "Enos Jones Park bonus: 6 to 8 stories by bonus area"
+   }
+  },
+  "Preservation Zone": {
+   "kind": "frozen",
+   "note": "Preservation Zone: existing historic buildings"
+  },
+  "9th and Brunswick Zone": {
+   "kind": "homes_per_acre",
+   "hpa": 55,
+   "note": "Ninth and Brunswick Zone: 55 homes/acre, 65 ft"
+  },
+  "Enos Jones Park Zone": {
+   "kind": "none",
+   "note": "Enos Jones Park"
+  },
+  "Park": {
+   "kind": "none",
+   "note": "park"
+  }
+ },
+ "Hackensack River Edge RDP": {
+  "_source": "Hackensack River Edge Redevelopment Plan, Amendment 6",
+  "*": {
+   "kind": "frozen",
+   "note": "open space and high-cube warehouse districts; housing not permitted"
+  }
+ }
+}

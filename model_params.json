@@ -1,0 +1,1315 @@
+{
+ "city_rate": 2.6474346666666664,
+ "abated_cut": 0.7888715809638357,
+ "hood_rate": {
+  "Lackawanna": [
+   2.7215840133594478,
+   11
+  ],
+  "Hamilton Park": [
+   6.560493827160494,
+   19
+  ],
+  "County Plaza": [
+   4.268737299990239,
+   40
+  ],
+  "West Bergen": [
+   2.9665276251373767,
+   39
+  ],
+  "Bergen Hill": [
+   2.733988448402582,
+   87
+  ],
+  "Bayside": [
+   2.489863251284104,
+   75
+  ],
+  "West Side": [
+   2.6236757943143814,
+   113
+  ],
+  "Jackson Hill North": [
+   1.985513950135342,
+   416
+  ],
+  "Lafayette": [
+   2.830154917997317,
+   111
+  ],
+  "State College": [
+   2.673870851803043,
+   75
+  ],
+  "Jackson Hill South": [
+   2.2290550902049624,
+   276
+  ],
+  "Country Village": [
+   1.9764833173041356,
+   195
+  ],
+  "Greenville": [
+   2.100395256916996,
+   133
+  ],
+  "West End": [
+   3.0388157312548687,
+   14
+  ],
+  "Journal Square": [
+   4.4860883038187405,
+   66
+  ],
+  "Marion": [
+   2.9326571297718154,
+   223
+  ],
+  "Paulus Hook": [
+   5.1155055066488835,
+   18
+  ],
+  "Hilltop": [
+   3.800692118326002,
+   15
+  ],
+  "The Island": [
+   4.0197837950672906,
+   8
+  ],
+  "Western Slope": [
+   3.1282143619291505,
+   259
+  ],
+  "Mount Pleasant": [
+   3.6393130531855515,
+   31
+  ],
+  "Hudson City": [
+   3.5697817717943465,
+   301
+  ],
+  "Waverly": [
+   3.51004855528483,
+   74
+  ],
+  "Liberty Harbor": [
+   3.178217885168564,
+   9
+  ],
+  "Sparrow Hill": [
+   3.1651452724775653,
+   77
+  ],
+  "The Village": [
+   7.046235204734484,
+   21
+  ],
+  "Newport": [
+   2.162909410146141,
+   14
+  ],
+  "Van Vorst Park": [
+   6.323258148183239,
+   21
+  ],
+  "Harsimus Cove": [
+   7.4502275,
+   21
+  ],
+  "Reservoir": [
+   3.290835305900532,
+   58
+  ],
+  "Riverview": [
+   4.05069754266695,
+   13
+  ],
+  "Palisade": [
+   2.908261355684954,
+   22
+  ]
+ },
+ "ward_rate": {
+  "D": [
+   3.369648891712445,
+   688
+  ],
+  "E": [
+   6.274924827643493,
+   109
+  ],
+  "C": [
+   3.369710397214749,
+   527
+  ],
+  "F": [
+   2.106473223133944,
+   557
+  ],
+  "B": [
+   2.5398233166451565,
+   346
+  ],
+  "A": [
+   2.1294953637203657,
+   662
+  ]
+ },
+ "emp_cap": {
+  "N.J.S.E.A.": [
+   3.0,
+   "all buildings",
+   76
+  ],
+  "HC": [
+   3.0,
+   "all buildings",
+   82
+  ],
+  "G": [
+   3.0,
+   "all buildings",
+   7
+  ],
+  "R-1": [
+   3.0,
+   "built 2000+",
+   2135
+  ],
+  "Jersey Avenue Light Rail": [
+   5,
+   "all buildings",
+   40
+  ],
+  "St. John's": [
+   15,
+   "all buildings",
+   3
+  ],
+  "Journal Square 2060": [
+   14,
+   "built 2000+",
+   78
+  ],
+  "Jersey Avenue Park": [
+   25,
+   "all buildings",
+   12
+  ],
+  "Holland Tunnel": [
+   3.0,
+   "all buildings",
+   6
+  ],
+  "Newport": [
+   35,
+   "built 2000+",
+   14
+  ],
+  "I": [
+   4,
+   "all buildings",
+   35
+  ],
+  "R-3": [
+   5,
+   "built 2000+",
+   58
+  ],
+  "Jersey Avenue Tenth Street": [
+   7,
+   "built 2000+",
+   5
+  ],
+  "Ninth Street II": [
+   3.0,
+   "all buildings",
+   60
+  ],
+  "Ninth Street": [
+   4,
+   "all buildings",
+   7
+  ],
+  "R-2": [
+   4,
+   "built 2000+",
+   13
+  ],
+  "H": [
+   5,
+   "built 2000+",
+   24
+  ],
+  "Hamilton Square": [
+   9,
+   "all buildings",
+   3
+  ],
+  "Betz Brewery": [
+   3.0,
+   "all buildings",
+   1
+  ],
+  "NC-1": [
+   5,
+   "built 2000+",
+   34
+  ],
+  "Montgomery Street": [
+   3.0,
+   "all buildings",
+   148
+  ],
+  "The Beacon": [
+   22,
+   "all buildings",
+   10
+  ],
+  "R-4": [
+   5,
+   "built 2000+",
+   5
+  ],
+  "Lafayette Park": [
+   3.0,
+   "all buildings",
+   129
+  ],
+  "RH-2": [
+   3.0,
+   "built 2000+",
+   5
+  ],
+  "Boyd McGuiness Park": [
+   11,
+   "all buildings",
+   4
+  ],
+  "RH-1": [
+   3.0,
+   "built 2000+",
+   7
+  ],
+  "Morris Canal": [
+   5,
+   "built 2000+",
+   112
+  ],
+  "WPD": [
+   3.0,
+   "all buildings",
+   10
+  ],
+  "C/A": [
+   3.0,
+   "all buildings",
+   22
+  ],
+  "RC-1": [
+   3.0,
+   "built 2000+",
+   31
+  ],
+  "P/O": [
+   3.0,
+   "all buildings",
+   6
+  ],
+  "Green Villa": [
+   3.0,
+   "built 2000+",
+   24
+  ],
+  "Jackson Hill": [
+   5,
+   "built 2000+",
+   71
+  ],
+  "Route 440 - Culver": [
+   6,
+   "all buildings",
+   36
+  ],
+  "West Side Ave": [
+   5,
+   "built 2000+",
+   17
+  ],
+  "Water Street": [
+   7,
+   "all buildings",
+   9
+  ],
+  "U": [
+   4,
+   "all buildings",
+   33
+  ],
+  "Ocean/Bayview": [
+   3.0,
+   "built 2000+",
+   39
+  ],
+  "RC-2": [
+   4,
+   "built 2000+",
+   24
+  ],
+  "Turnkey": [
+   3.0,
+   "built 2000+",
+   29
+  ],
+  "M": [
+   3.0,
+   "all buildings",
+   53
+  ],
+  "Ocean Avenue South": [
+   3.0,
+   "all buildings",
+   77
+  ],
+  "Gregory Park": [
+   22,
+   "all buildings",
+   4
+  ],
+  "Block 13102": [
+   50,
+   "all buildings",
+   3
+  ],
+  "NC-3": [
+   7,
+   "all buildings",
+   7
+  ],
+  "Jackson Avenue": [
+   4,
+   "all buildings",
+   83
+  ],
+  "McGinley Square": [
+   4,
+   "all buildings",
+   30
+  ],
+  "Bates Street": [
+   3.0,
+   "all buildings",
+   30
+  ],
+  "Greenville Industrial": [
+   3.0,
+   "all buildings",
+   27
+  ],
+  "Hoboken Avenue": [
+   5,
+   "all buildings",
+   1
+  ],
+  "Colgate": [
+   40,
+   "all buildings",
+   6
+  ],
+  "1 Exchange Place": [
+   10,
+   "all buildings",
+   1
+  ],
+  "Exchange Place": [
+   37,
+   "all buildings",
+   2
+  ],
+  "Grand Jersey": [
+   6,
+   "all buildings",
+   6
+  ],
+  "Liberty Harbor North": [
+   33,
+   "built 2000+",
+   10
+  ],
+  "Fayette-Broadway": [
+   11,
+   "all buildings",
+   3
+  ],
+  "Grove Street N.D.P.": [
+   3.0,
+   "all buildings",
+   75
+  ],
+  "Luis Munoz Marin": [
+   4,
+   "all buildings",
+   4
+  ],
+  "Block 10102": [
+   17,
+   "all buildings",
+   2
+  ],
+  "Powerhouse": [
+   28,
+   "built 2000+",
+   6
+  ],
+  "Tidewater": [
+   15,
+   "built 2000+",
+   7
+  ],
+  "Boland Street RDP": [
+   3.0,
+   "all buildings",
+   1
+  ],
+  "NC-2": [
+   3.0,
+   "all buildings",
+   22
+  ],
+  "Republic Container": [
+   3.0,
+   "built 2000+",
+   74
+  ],
+  "PI": [
+   3.0,
+   "all buildings",
+   6
+  ],
+  "Paulus Hook": [
+   14,
+   "all buildings",
+   2
+  ],
+  "Exchange Place North": [
+   45,
+   "all buildings",
+   8
+  ],
+  "Harsimus Cove Station": [
+   40,
+   "all buildings",
+   6
+  ],
+  "Canal Crossing": [
+   3.0,
+   "all buildings",
+   26
+  ],
+  "Montgomery Gateway": [
+   4,
+   "all buildings",
+   36
+  ],
+  "Bright and Varick": [
+   5,
+   "all buildings",
+   1
+  ],
+  "Bright Street RDP": [
+   4,
+   "all buildings",
+   7
+  ],
+  "RC-3": [
+   4,
+   "built 2000+",
+   35
+  ],
+  "Beacon Avenue": [
+   3.0,
+   "all buildings",
+   15
+  ],
+  "Dixon Crucible": [
+   4,
+   "all buildings",
+   5
+  ],
+  "Wayne Street": [
+   3.0,
+   "all buildings",
+   2
+  ],
+  "Hackensack River Edge RDP": [
+   3.0,
+   "all buildings",
+   13
+  ],
+  "Village": [
+   5,
+   "built 2000+",
+   6
+  ],
+  "Garfield Ave": [
+   3.0,
+   "all buildings",
+   9
+  ],
+  "Sip Avenue Gateway": [
+   3.0,
+   "built 2000+",
+   36
+  ],
+  "Majestic Theater II": [
+   7,
+   "all buildings",
+   2
+  ],
+  "Grand Street": [
+   3.0,
+   "all buildings",
+   26
+  ],
+  "Sixth Street Embankment": [
+   3.0,
+   "all buildings",
+   1
+  ],
+  "Enos Jones": [
+   3.0,
+   "all buildings",
+   20
+  ],
+  "Grove and Mercer": [
+   4,
+   "all buildings",
+   17
+  ],
+  "Majestic Theater": [
+   4,
+   "all buildings",
+   3
+  ],
+  "Grove Street Station": [
+   19,
+   "all buildings",
+   1
+  ],
+  "Block 239 Lot 47": [
+   5,
+   "all buildings",
+   1
+  ],
+  "Columbus Corner": [
+   4,
+   "all buildings",
+   1
+  ],
+  "Newark Ave RDP": [
+   4,
+   "all buildings",
+   39
+  ],
+  "Morgan Grove Marin": [
+   35,
+   "all buildings",
+   12
+  ],
+  "Laurel Saddlewood": [
+   3.0,
+   "all buildings",
+   38
+  ],
+  "8 Erie": [
+   3.0,
+   "all buildings",
+   1
+  ],
+  "Henderson Street South": [
+   3.0,
+   "all buildings",
+   7
+  ],
+  "Liberty Harbor": [
+   3.0,
+   "all buildings",
+   27
+  ],
+  "Chapel Avenue Industrial Park": [
+   3.0,
+   "all buildings",
+   4
+  ],
+  "Claremont Industrial": [
+   3.0,
+   "all buildings",
+   2
+  ],
+  "Droyers Point": [
+   3.0,
+   "all buildings",
+   1
+  ],
+  "Caven Point": [
+   5,
+   "all buildings",
+   3
+  ],
+  "NJCU West Campus": [
+   6,
+   "all buildings",
+   3
+  ],
+  "Hopkins and Central": [
+   4,
+   "all buildings",
+   3
+  ],
+  "Central Avenue Block 2901": [
+   3.0,
+   "all buildings",
+   13
+  ],
+  "C": [
+   3.0,
+   "all buildings",
+   3
+  ],
+  "Summit and Fairmount": [
+   9,
+   "all buildings",
+   1
+  ]
+ },
+ "plan_rate": {
+  "N.J.S.E.A.": [
+   4.195861374644482,
+   94
+  ],
+  "HC": [
+   3.9010021076442216,
+   173
+  ],
+  "R-1": [
+   8.824776369698204,
+   21634
+  ],
+  "Jersey Avenue Light Rail": [
+   20.063605719440808,
+   68
+  ],
+  "St. John's": [
+   19.504535244991086,
+   9
+  ],
+  "Journal Square 2060": [
+   19.72403847316223,
+   1003
+  ],
+  "Jersey Avenue Park": [
+   53.8045719601797,
+   36
+  ],
+  "Holland Tunnel": [
+   6.224652603098628,
+   10
+  ],
+  "Newport": [
+   94.36322610592198,
+   75
+  ],
+  "I": [
+   7.285698545217324,
+   74
+  ],
+  "R-3": [
+   12.947704566327278,
+   984
+  ],
+  "P/O": [
+   3.595945943484154,
+   18
+  ],
+  "Jersey Avenue Tenth Street": [
+   20.955335303167686,
+   23
+  ],
+  "Ninth Street II": [
+   18.90426843161372,
+   62
+  ],
+  "Ninth Street": [
+   29.92445519972431,
+   10
+  ],
+  "R-2": [
+   32.570484339705885,
+   134
+  ],
+  "H": [
+   36.68624603368674,
+   1715
+  ],
+  "Hamilton Square": [
+   53.998079529252294,
+   5
+  ],
+  "NC-1": [
+   19.653518772235522,
+   926
+  ],
+  "Montgomery Street": [
+   5.171741400313243,
+   151
+  ],
+  "The Beacon": [
+   29.762515862737164,
+   20
+  ],
+  "R-4": [
+   34.236192273029054,
+   7
+  ],
+  "Lafayette Park": [
+   8.18086130802178,
+   134
+  ],
+  "RH-2": [
+   9.93394512445523,
+   335
+  ],
+  "Boyd McGuiness Park": [
+   14.976146409353486,
+   7
+  ],
+  "RH-1": [
+   5.727513803441997,
+   569
+  ],
+  "Morris Canal": [
+   11.16979770834432,
+   965
+  ],
+  "WPD": [
+   2.201157484251575,
+   11
+  ],
+  "C/A": [
+   5.764094238877203,
+   39
+  ],
+  "RC-1": [
+   10.846678277796778,
+   512
+  ],
+  "Green Villa": [
+   4.824068312418644,
+   117
+  ],
+  "Jackson Hill": [
+   10.51413873274151,
+   450
+  ],
+  "Route 440 - Culver": [
+   11.411146729683646,
+   50
+  ],
+  "West Side Ave": [
+   11.932504453964999,
+   59
+  ],
+  "Ocean/Bayview": [
+   6.261769592749666,
+   175
+  ],
+  "RC-2": [
+   14.841907412992882,
+   629
+  ],
+  "Turnkey": [
+   5.573775628325769,
+   179
+  ],
+  "M": [
+   9.034940708003324,
+   61
+  ],
+  "Ocean Avenue South": [
+   7.307468768428257,
+   92
+  ],
+  "Gregory Park": [
+   32.87309499484434,
+   5
+  ],
+  "NC-3": [
+   77.79244536266003,
+   8
+  ],
+  "Jackson Avenue": [
+   10.369189356534289,
+   79
+  ],
+  "McGinley Square": [
+   20.285067168795337,
+   37
+  ],
+  "U": [
+   13.31933380199504,
+   24
+  ],
+  "Grand Jersey": [
+   4.038538410558395,
+   23
+  ],
+  "Bates Street": [
+   14.654178350122258,
+   47
+  ],
+  "Enos Jones": [
+   36.89184013441428,
+   48
+  ],
+  "Water Street": [
+   16.84227019835071,
+   18
+  ],
+  "Colgate": [
+   112.67706199970611,
+   17
+  ],
+  "Liberty Harbor North": [
+   53.956896875923384,
+   61
+  ],
+  "Fayette-Broadway": [
+   66.17668173671218,
+   7
+  ],
+  "Grove Street N.D.P.": [
+   21.84890437672508,
+   86
+  ],
+  "Sixth Street Embankment": [
+   5.360188223250876,
+   13
+  ],
+  "Exchange Place North": [
+   67.1723857432562,
+   18
+  ],
+  "Powerhouse": [
+   151.62076141348143,
+   30
+  ],
+  "Tidewater": [
+   43.01676312723547,
+   37
+  ],
+  "NC-2": [
+   7.780328705665228,
+   34
+  ],
+  "Chapel Avenue Industrial Park": [
+   5.112140673675009,
+   7
+  ],
+  "C": [
+   2.161962993143972,
+   5
+  ],
+  "Republic Container": [
+   4.254630138692073,
+   78
+  ],
+  "PI": [
+   1.9155725248847482,
+   9
+  ],
+  "Greenville Industrial": [
+   1.5745611623261138,
+   32
+  ],
+  "Harsimus Cove Station": [
+   86.26201052374948,
+   21
+  ],
+  "Canal Crossing": [
+   4.3440010506068605,
+   75
+  ],
+  "Montgomery Gateway": [
+   37.35976177875792,
+   53
+  ],
+  "Bright Street RDP": [
+   56.995528763129116,
+   16
+  ],
+  "RC-3": [
+   36.4667384931238,
+   630
+  ],
+  "Beacon Avenue": [
+   6.703010100982649,
+   16
+  ],
+  "Dixon Crucible": [
+   31.186285522176277,
+   13
+  ],
+  "Sip Avenue Gateway": [
+   7.9873753089086765,
+   60
+  ],
+  "Hackensack River Edge RDP": [
+   1.7190449396406244,
+   18
+  ],
+  "Village": [
+   28.09423010328513,
+   73
+  ],
+  "Garfield Ave": [
+   2.730847933084742,
+   16
+  ],
+  "Grand Street": [
+   17.638467650560155,
+   26
+  ],
+  "Grove and Mercer": [
+   31.859272215226735,
+   19
+  ],
+  "Columbus Corner": [
+   22.216953274361188,
+   5
+  ],
+  "Newark Ave RDP": [
+   32.45426899197216,
+   41
+  ],
+  "Morgan Grove Marin": [
+   37.42359882783424,
+   20
+  ],
+  "Laurel Saddlewood": [
+   18.72185204054556,
+   38
+  ],
+  "Henderson Street South": [
+   12.284156115885601,
+   6
+  ],
+  "Claremont Industrial": [
+   1.103300716692569,
+   5
+  ],
+  "Caven Point": [
+   47.261334737606305,
+   35
+  ],
+  "Liberty Harbor": [
+   2.9005580830269198,
+   32
+  ],
+  "Droyers Point": [
+   6.224701433224354,
+   8
+  ],
+  "NJCU West Campus": [
+   11.729940404593219,
+   5
+  ],
+  "Central Avenue Block 2901": [
+   10.299111811126025,
+   13
+  ]
+ },
+ "hist_med": {
+  "Hamilton Park Historic District": 3.0,
+  "West Bergen - East Lincoln Park Historic District": 2.5,
+  "Paulus Hook Historic District": 3.0,
+  "Van Vorst Park Historic District": 3.0,
+  "Harsimus Cove Historic District": 3.0
+ },
+ "hist_p75": {
+  "Hamilton Park Historic District": 3.0,
+  "West Bergen - East Lincoln Park Historic District": 2.5,
+  "Paulus Hook Historic District": 3.0,
+  "Van Vorst Park Historic District": 3.0,
+  "Harsimus Cove Historic District": 3.0
+ },
+ "excluded": {
+  "zone does not allow housing": 868,
+  "condo": 1890,
+  "utility land": 28,
+  "sliver lot (<500 sf)": 51,
+  "plan with too little data": 96,
+  "street, rail, utility or park": 215,
+  "no zone": 4
+ },
+ "floor_rate_city": 4.976876344086022,
+ "per_unit_city": 6567.379318181818,
+ "plan_overrides": {
+  "Journal Square 2060": {
+   "lots": 1078,
+   "built out / recent": 259,
+   "underbuilt": 655,
+   "condo or sliver": 32,
+   "vacant / parking": 116,
+   "no housing / not developable": 16,
+   "no district": 3
+  },
+  "Moris Canal": {
+   "lots": 1050,
+   "no housing / not developable": 102,
+   "built out / recent": 686,
+   "vacant / parking": 94,
+   "underbuilt": 101,
+   "condo or sliver": 67
+  },
+  "Newport": {
+   "lots": 97,
+   "underbuilt": 27,
+   "vacant / parking": 20,
+   "built out / recent": 24,
+   "no housing / not developable": 21,
+   "condo or sliver": 5
+  },
+  "Liberty Harbor North": {
+   "lots": 75,
+   "no housing / not developable": 14,
+   "built out / recent": 11,
+   "condo or sliver": 7,
+   "underbuilt": 11,
+   "vacant / parking": 32
+  },
+  "Bayfront I": {
+   "lots": 20,
+   "vacant / parking": 14,
+   "no housing / not developable": 4,
+   "underbuilt": 2
+  },
+  "Canal Crossing": {
+   "lots": 109,
+   "recent / not developable": 1,
+   "underbuilt": 43,
+   "vacant / parking": 63,
+   "no housing / not developable": 2
+  },
+  "Grand Jersey": {
+   "lots": 47,
+   "vacant / parking": 21,
+   "no housing / not developable": 22,
+   "underbuilt": 4
+  },
+  "M (Medical)": {
+   "lots": 62,
+   "vacant / parking": 4,
+   "underbuilt": 57,
+   "condo or sliver": 1
+  },
+  "Laurel Saddlewood": {
+   "lots": 39,
+   "underbuilt": 38,
+   "no housing / not developable": 1
+  },
+  "Harsimus Cove Station": {
+   "lots": 29,
+   "vacant / parking": 5,
+   "condo or sliver": 6,
+   "built out / recent": 5,
+   "underbuilt": 6,
+   "no housing / not developable": 7
+  },
+  "Powerhouse Arts District": {
+   "lots": 34,
+   "vacant / parking": 8,
+   "built out / recent": 15,
+   "condo or sliver": 8,
+   "no housing / not developable": 1,
+   "underbuilt": 2
+  },
+  "Exchange Place North": {
+   "lots": 20,
+   "condo or sliver": 2,
+   "no housing / not developable": 3,
+   "built out / recent": 7,
+   "vacant / parking": 6,
+   "underbuilt": 2
+  },
+  "Jersey Avenue Tenth Street": {
+   "lots": 30,
+   "built out / recent": 8,
+   "underbuilt": 4,
+   "vacant / parking": 17,
+   "condo or sliver": 1
+  },
+  "Jersey Avenue Light Rail": {
+   "lots": 81,
+   "condo or sliver": 7,
+   "underbuilt": 15,
+   "vacant / parking": 27,
+   "built out / recent": 32
+  },
+  "Jersey Avenue Park": {
+   "lots": 49,
+   "built out / recent": 12,
+   "underbuilt": 9,
+   "vacant / parking": 16,
+   "no housing / not developable": 10,
+   "condo or sliver": 2,
+   "no district": 1
+  },
+  "Route 440 - Culver": {
+   "lots": 50,
+   "built out / recent": 6,
+   "underbuilt": 31,
+   "vacant / parking": 12,
+   "condo or sliver": 1
+  },
+  "Colgate": {
+   "lots": 21,
+   "built out / recent": 6,
+   "no housing / not developable": 5,
+   "underbuilt": 2,
+   "condo or sliver": 7,
+   "vacant / parking": 1
+  },
+  "Montgomery Gateway": {
+   "lots": 59,
+   "built out / recent": 25,
+   "condo or sliver": 14,
+   "underbuilt": 16,
+   "vacant / parking": 3,
+   "no housing / not developable": 1
+  },
+  "Liberty Harbor": {
+   "kept estimate": 44,
+   "lots": 75,
+   "no housing / not developable": 75
+  },
+  "Caven Point": {
+   "lots": 42,
+   "no housing / not developable": 41,
+   "vacant / parking": 1
+  },
+  "Jackson Hill": {
+   "lots": 527,
+   "underbuilt": 173,
+   "built out / recent": 245,
+   "vacant / parking": 88,
+   "no housing / not developable": 10,
+   "kept estimate": 3,
+   "condo or sliver": 11
+  },
+  "Montgomery Street": {
+   "lots": 166,
+   "underbuilt": 81,
+   "built out / recent": 68,
+   "no housing / not developable": 11,
+   "vacant / parking": 6
+  },
+  "Newark Avenue Downtown": {
+   "lots": 42,
+   "underbuilt": 16,
+   "built out / recent": 22,
+   "condo or sliver": 1,
+   "vacant / parking": 3
+  },
+  "Sixth Street Embankment": {
+   "lots": 13,
+   "no housing / not developable": 6,
+   "underbuilt": 1,
+   "vacant / parking": 6
+  },
+  "Holland Tunnel": {
+   "lots": 10,
+   "built out / recent": 8,
+   "vacant / parking": 2
+  },
+  "Tidewater": {
+   "lots": 41,
+   "no housing / not developable": 5,
+   "built out / recent": 16,
+   "condo or sliver": 9,
+   "vacant / parking": 9,
+   "underbuilt": 2
+  },
+  "Gregory Park": {
+   "lots": 6,
+   "built out / recent": 4,
+   "underbuilt": 1,
+   "vacant / parking": 1
+  },
+  "Morgan Grove Marin": {
+   "lots": 20,
+   "built out / recent": 7,
+   "underbuilt": 4,
+   "vacant / parking": 5,
+   "condo or sliver": 1,
+   "no housing / not developable": 3
+  },
+  "The Beacon": {
+   "lots": 25,
+   "built out / recent": 9,
+   "underbuilt": 2,
+   "vacant / parking": 9,
+   "condo or sliver": 5
+  },
+  "Water Street": {
+   "lots": 33,
+   "vacant / parking": 14,
+   "underbuilt": 6,
+   "built out / recent": 5,
+   "condo or sliver": 6,
+   "no housing / not developable": 2
+  },
+  "Garfield Avenue": {
+   "lots": 17,
+   "built out / recent": 7,
+   "vacant / parking": 6,
+   "condo or sliver": 1,
+   "underbuilt": 3
+  },
+  "Bates Street": {
+   "lots": 50,
+   "no housing / not developable": 4,
+   "built out / recent": 12,
+   "vacant / parking": 15,
+   "underbuilt": 19
+  },
+  "Green Villa": {
+   "lots": 134,
+   "vacant / parking": 17,
+   "built out / recent": 102,
+   "underbuilt": 14,
+   "condo or sliver": 1
+  },
+  "Enos Jones": {
+   "lots": 58,
+   "condo or sliver": 11,
+   "vacant / parking": 22,
+   "no housing / not developable": 6,
+   "built out / recent": 7,
+   "underbuilt": 12,
+   "kept estimate": 1
+  },
+  "Hackensack River Edge RDP": {
+   "lots": 30,
+   "built out / recent": 15,
+   "vacant / parking": 15
+  }
+ },
+ "adu": {
+  "eligible_lots": 17548,
+  "total_tax_all": 61802081,
+  "in_historic": 333,
+  "floor_rate_city": 4.977979926244691
+ }
+}

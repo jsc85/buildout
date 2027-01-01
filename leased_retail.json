@@ -1,0 +1,26 @@
+{
+ "_note": "Large retail assumed to be under 20+ year leases (user): counted, with value discounted x0.46 (redevelopment after 20 years at 4%; build_data.py). Keys block-lot.",
+ "Newport Centre mall and its garages": [
+  "7303-8",
+  "7303-3",
+  "7303-13",
+  "7303-14",
+  "7303-2",
+  "7303-12",
+  "7303-4",
+  "7301.01-2",
+  "7303-7"
+ ],
+ "Big-box centers north of the Holland Tunnel": [
+  "7301-1",
+  "7202-2",
+  "8703-3",
+  "11603-47.02"
+ ],
+ "Other large shopping centers": [
+  "16001-4",
+  "16001-6",
+  "12605-1"
+ ],
+ "_note2": "396 Marin Blvd (BJ's) added and 400 Marin Blvd removed per user (Oct 2026): the ShopRite at 400 Marin closed and moved to 99 Provost St, so 400 Marin is expected to be redeveloped next; the BJ's center not for a while."
+}
