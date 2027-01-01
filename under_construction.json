@@ -1,0 +1,915 @@
+{
+ "14502-13": {
+  "project": "50 HUDSON ST.",
+  "homes": 924.0,
+  "share": 1
+ },
+ "11603-29": {
+  "project": "20 COLUMBUS DR.",
+  "homes": 800.0,
+  "share": 1
+ },
+ "11603-31.04": {
+  "project": "201 Hudson by Urby (200 Greene phase 2)",
+  "homes": 748.0,
+  "share": 0.7326,
+  "note": "748 of about 1,021 homes on this lot; the approval's other 789 homes haven't started"
+ },
+ "7904-1.03": {
+  "project": "25 Van Reipen Ave",
+  "homes": 689.0,
+  "share": 1
+ },
+ "6003-1.01": {
+  "project": "290 COLES ST.",
+  "homes": 682.0,
+  "share": 1
+ },
+ "6003-2.03": {
+  "project": "290 COLES ST.",
+  "homes": 682.0,
+  "share": 1
+ },
+ "11612-1": {
+  "project": "107 MORGAN ST.",
+  "homes": 613.0,
+  "share": 1
+ },
+ "9404-34.03": {
+  "project": "808 PAVONIA AVE.",
+  "homes": 598.0,
+  "share": 1
+ },
+ "7302-3.21": {
+  "project": "20 LONG SLIP",
+  "homes": 528.0,
+  "share": 1
+ },
+ "7102-7": {
+  "project": "619 GROVE ST.",
+  "homes": 444.0,
+  "share": 1
+ },
+ "7904-14.02": {
+  "project": "8 Homestead Pl / 612 Pavonia Ave (Namdar)",
+  "homes": 432.0,
+  "share": 1
+ },
+ "7902-25.01": {
+  "project": "693-701 Newark Ave.",
+  "homes": 360.0,
+  "share": 1
+ },
+ "15801-24.01": {
+  "project": "201 GROVE ST.",
+  "homes": 300.0,
+  "share": 1
+ },
+ "15801-25": {
+  "project": "201 GROVE ST.",
+  "homes": 300.0,
+  "share": 1
+ },
+ "21501-20.01": {
+  "project": "Canal Crossing Phase 1 (900 Garfield Ave, Boraie)",
+  "homes": 293.0,
+  "share": 1
+ },
+ "21501-19.01": {
+  "project": "Canal Crossing Phase 1 (900 Garfield Ave, Boraie)",
+  "homes": 293.0,
+  "share": 1
+ },
+ "7302-52": {
+  "project": "480 Washington Blvd.",
+  "homes": 288.0,
+  "share": 1
+ },
+ "7302-54": {
+  "project": "480 Washington Blvd.",
+  "homes": 288.0,
+  "share": 1
+ },
+ "7302-56": {
+  "project": "480 Washington Blvd.",
+  "homes": 288.0,
+  "share": 1
+ },
+ "6004-1.01": {
+  "project": "676 MONMOUTH ST.",
+  "homes": 281.0,
+  "share": 1
+ },
+ "20902-85": {
+  "project": "49-51 Morton Place",
+  "homes": 264.0,
+  "share": 1
+ },
+ "7903-1.02": {
+  "project": "Imperial Tower (2966 Kennedy Blvd, 56 stories, 154-room hotel)",
+  "homes": 252.0,
+  "share": 1
+ },
+ "20403-1.01": {
+  "project": "674 Route 440",
+  "homes": 218.0,
+  "share": 1
+ },
+ "21901.01-4.01": {
+  "project": "Bayfront Promenade (Bayfront Phase 1, Pennrose / PATHS)",
+  "homes": 210.0,
+  "share": 0.0482,
+  "note": "210 of about 4,359 homes on this lot"
+ },
+ "20704-1": {
+  "project": "129 Yale Ave (Phase 2A of 100 Water Street)",
+  "homes": 125.0,
+  "share": 1
+ },
+ "20704-2": {
+  "project": "129 Yale Ave (Phase 2A of 100 Water Street)",
+  "homes": 125.0,
+  "share": 1
+ },
+ "6005-13.01": {
+  "project": "680 MONMOUTH ST.",
+  "homes": 184.0,
+  "share": 1
+ },
+ "6304-4.01": {
+  "project": "3089 Kennedy Blvd (Journal Square Estates, building on lot 6304-4.01)",
+  "homes": 183.0,
+  "share": 1
+ },
+ "6002-8": {
+  "project": "659 Grove Street",
+  "homes": 139.0,
+  "share": 1
+ },
+ "15801-23.02": {
+  "project": "251-257 Grand Street",
+  "homes": 106.0,
+  "share": 1
+ },
+ "15801-23.05": {
+  "project": "251-257 Grand Street",
+  "homes": 106.0,
+  "share": 1
+ },
+ "15801-23.06": {
+  "project": "251-257 Grand Street",
+  "homes": 106.0,
+  "share": 1
+ },
+ "15801-23.07": {
+  "project": "251-257 Grand Street",
+  "homes": 106.0,
+  "share": 1
+ },
+ "13601-1": {
+  "project": "591 Montgomery Street",
+  "homes": 98.0,
+  "share": 1
+ },
+ "15201-64.01": {
+  "project": "201 Summit Ave",
+  "homes": 86.0,
+  "share": 1
+ },
+ "15201-1.01": {
+  "project": "11 INGWERSEN PL",
+  "homes": 80.0,
+  "share": 1
+ },
+ "13302-22": {
+  "project": "829 Bergen Ave",
+  "homes": 77.0,
+  "share": 1
+ },
+ "12308-8.01": {
+  "project": "181-189 Academy Street",
+  "homes": 70.0,
+  "share": 1
+ },
+ "12308-9.01": {
+  "project": "181-189 Academy Street",
+  "homes": 70.0,
+  "share": 1
+ },
+ "17905-24": {
+  "project": "604-606 Communipaw Avenue",
+  "homes": 69.0,
+  "share": 1
+ },
+ "17905-24.01": {
+  "project": "604-606 Communipaw Avenue",
+  "homes": 69.0,
+  "share": 1
+ },
+ "17905-25": {
+  "project": "604-606 Communipaw Avenue",
+  "homes": 69.0,
+  "share": 1
+ },
+ "12704-15": {
+  "project": "163-5 NEWARK AVE.",
+  "homes": 50.0,
+  "share": 1
+ },
+ "7902-33.01": {
+  "project": "685 NEWARK AVE.",
+  "homes": 49.0,
+  "share": 1
+ },
+ "17506-8.01": {
+  "project": "403 WHITON ST.",
+  "homes": 49.0,
+  "share": 1
+ },
+ "28102-1": {
+  "project": "1720 Kennedy Blvd",
+  "homes": 44.0,
+  "share": 1
+ },
+ "13204-60": {
+  "project": "140 Glenwood Ave",
+  "homes": 43.0,
+  "share": 1
+ },
+ "11405-2.02": {
+  "project": "144 C. COLUMBUS DR.",
+  "homes": 41.0,
+  "share": 1
+ },
+ "17403-1": {
+  "project": "359-361 Johnston Avenue (at Pacific)",
+  "homes": 35.0,
+  "share": 1
+ },
+ "17403-2": {
+  "project": "359-361 Johnston Avenue (at Pacific)",
+  "homes": 35.0,
+  "share": 1
+ },
+ "15201-24": {
+  "project": "78 STORMS AVE.",
+  "homes": 35.0,
+  "share": 1
+ },
+ "13204-62": {
+  "project": "146-152 Glenwood Ave, phases 2-3",
+  "homes": 30.0,
+  "share": 1
+ },
+ "11405-6": {
+  "project": "155 Newark Avenue",
+  "homes": 28.0,
+  "share": 1
+ },
+ "17902-15.01": {
+  "project": "577 JACKSON AVE.",
+  "homes": 28.0,
+  "share": 1
+ },
+ "22605-1": {
+  "project": "336-342 MLK Drive",
+  "homes": 25.0,
+  "share": 1
+ },
+ "19401-19.05": {
+  "project": "427 Bergen Ave",
+  "homes": 23.0,
+  "share": 1
+ },
+ "16803-75.01": {
+  "project": "170-174 Monticello Ave",
+  "homes": 22.0,
+  "share": 1
+ },
+ "6603-31": {
+  "project": "88 HIGHWAY 139",
+  "homes": 22.0,
+  "share": 1
+ },
+ "12204-23": {
+  "project": "236 ACADEMY ST.",
+  "homes": 21.0,
+  "share": 1
+ },
+ "12204-23.01": {
+  "project": "236 ACADEMY ST.",
+  "homes": 21.0,
+  "share": 1
+ },
+ "12204-24": {
+  "project": "236 ACADEMY ST.",
+  "homes": 21.0,
+  "share": 1
+ },
+ "9202-4.01": {
+  "project": "27-29 Fayette Ave",
+  "homes": 20.0,
+  "share": 1
+ },
+ "5705-26": {
+  "project": "121 OAKLAND AVE.",
+  "homes": 18.0,
+  "share": 1
+ },
+ "5705-26.01": {
+  "project": "121 OAKLAND AVE.",
+  "homes": 18.0,
+  "share": 1
+ },
+ "5705-27": {
+  "project": "121 OAKLAND AVE.",
+  "homes": 18.0,
+  "share": 1
+ },
+ "5705-28": {
+  "project": "121 OAKLAND AVE.",
+  "homes": 18.0,
+  "share": 1
+ },
+ "13204-69": {
+  "project": "850 West Side Avenue",
+  "homes": 18.0,
+  "share": 1
+ },
+ "501-1": {
+  "project": "3716 Kennedy Blvd",
+  "homes": 16.0,
+  "share": 1
+ },
+ "13203-34": {
+  "project": "88 HIGHLAND AVE.",
+  "homes": 14.0,
+  "share": 1
+ },
+ "4404-22": {
+  "project": "83 HUTTON ST.",
+  "homes": 14.0,
+  "share": 1
+ },
+ "14403-1": {
+  "project": "83 - 89 Morris Street",
+  "homes": 13.0,
+  "share": 1
+ },
+ "14403-5": {
+  "project": "83 - 89 Morris Street",
+  "homes": 13.0,
+  "share": 1
+ },
+ "10404-4.01": {
+  "project": "23 Marion Place",
+  "homes": 11.0,
+  "share": 1
+ },
+ "2805-29": {
+  "project": "421 Central Avenue",
+  "homes": 10.0,
+  "share": 1
+ },
+ "2805-30": {
+  "project": "421 Central Avenue",
+  "homes": 10.0,
+  "share": 1
+ },
+ "22101-29": {
+  "project": "194 & 196 Culver Avenue",
+  "homes": 9.0,
+  "share": 1
+ },
+ "22101-30": {
+  "project": "194 & 196 Culver Avenue",
+  "homes": 9.0,
+  "share": 1
+ },
+ "26302-4": {
+  "project": "203 STEVENS AVE.",
+  "homes": 9.0,
+  "share": 1
+ },
+ "11101-10": {
+  "project": "319-321 Fourth Street",
+  "homes": 8.0,
+  "share": 1
+ },
+ "11101-11": {
+  "project": "319-321 Fourth Street",
+  "homes": 8.0,
+  "share": 1
+ },
+ "7806-23": {
+  "project": "866 Newark Avenue",
+  "homes": 8.0,
+  "share": 1
+ },
+ "19003-18": {
+  "project": "278 Pine Street",
+  "homes": 6.0,
+  "share": 1
+ },
+ "2802-2": {
+  "project": "982 Summit Avenue",
+  "homes": 6.0,
+  "share": 1
+ },
+ "1202-15": {
+  "project": "240 Terrace Ave",
+  "homes": 5.0,
+  "share": 1
+ },
+ "10503-30": {
+  "project": "88 ROMAINE AVE.",
+  "homes": 4.0,
+  "share": 1
+ },
+ "11106-7": {
+  "project": "305 Third St",
+  "homes": 4.0,
+  "share": 1
+ },
+ "3304-46": {
+  "project": "285 LIBERTY AVENUE",
+  "homes": 4.0,
+  "share": 1
+ },
+ "14701-5": {
+  "project": "221 – 223 Nunda Ave",
+  "homes": 4.0,
+  "share": 1
+ },
+ "20102-67": {
+  "project": "209 Halladay Street",
+  "homes": 4.0,
+  "share": 1
+ },
+ "20102-68": {
+  "project": "209 Halladay Street",
+  "homes": 4.0,
+  "share": 1
+ },
+ "1703-35": {
+  "project": "457 Ogden Ave",
+  "homes": 4.0,
+  "share": 1
+ },
+ "2905-42": {
+  "project": "204 WEBSTER AVE",
+  "homes": 4.0,
+  "share": 1
+ },
+ "20602-20": {
+  "project": "69 BOYD AVE.",
+  "homes": 4.0,
+  "share": 1
+ },
+ "24904-2": {
+  "project": "62 BERGEN AVE",
+  "homes": 4.0,
+  "share": 1
+ },
+ "15302-15": {
+  "project": "184 Summit Ave",
+  "homes": 4.0,
+  "share": 1
+ },
+ "13905-11": {
+  "project": "89 Bright Street",
+  "homes": 3.0,
+  "share": 1
+ },
+ "12201-3": {
+  "project": "68 JORDAN AVE.",
+  "homes": 3.0,
+  "share": 1
+ },
+ "23802-69": {
+  "project": "6 STEGMAN PL.",
+  "homes": 3.0,
+  "share": 1
+ },
+ "1505-12": {
+  "project": "123 North St",
+  "homes": 3.0,
+  "share": 1
+ },
+ "1505-7": {
+  "project": "133 North St",
+  "homes": 3.0,
+  "share": 1
+ },
+ "20801-47": {
+  "project": "260 Ege Ave",
+  "homes": 3.0,
+  "share": 1
+ },
+ "2804-43": {
+  "project": "34 Charles St",
+  "homes": 3.0,
+  "share": 1
+ },
+ "1507-25": {
+  "project": "10 BLEECKER ST.",
+  "homes": 2.0,
+  "share": 1
+ },
+ "2801-45": {
+  "project": "190 GRIFFITH ST.",
+  "homes": 2.0,
+  "share": 1
+ },
+ "6602-19": {
+  "project": "122 ST. PAULS AVE.",
+  "homes": 2.0,
+  "share": 1
+ },
+ "12406-11": {
+  "project": "443 MERCER ST.",
+  "homes": 2.0,
+  "share": 1
+ },
+ "19603-7": {
+  "project": "349 ARLINGTON AVE.",
+  "homes": 2.0,
+  "share": 1
+ },
+ "20101-63": {
+  "project": "165 VAN HORNE ST.",
+  "homes": 2.0,
+  "share": 1
+ },
+ "20302-16": {
+  "project": "31 MONITOR ST.",
+  "homes": 2.0,
+  "share": 1
+ },
+ "20302-17": {
+  "project": "29A MONITOR ST.",
+  "homes": 2.0,
+  "share": 1
+ },
+ "24904-9.01": {
+  "project": "231 DWIGHT ST.",
+  "homes": 2.0,
+  "share": 1
+ },
+ "24904-9.02": {
+  "project": "229 DWIGHT ST.",
+  "homes": 2.0,
+  "share": 1
+ },
+ "24904-9.03": {
+  "project": "227 DWIGHT ST.",
+  "homes": 2.0,
+  "share": 1
+ },
+ "24904-9.04": {
+  "project": "225 DWIGHT ST.",
+  "homes": 2.0,
+  "share": 1
+ },
+ "24904-9.05": {
+  "project": "223 DWIGHT ST.",
+  "homes": 2.0,
+  "share": 1
+ },
+ "24904-9.06": {
+  "project": "221 DWIGHT ST.",
+  "homes": 2.0,
+  "share": 1
+ },
+ "24904-9.07": {
+  "project": "219 DWIGHT ST.",
+  "homes": 2.0,
+  "share": 1
+ },
+ "2701-16": {
+  "project": "217 Griffith St",
+  "homes": 2.0,
+  "share": 1
+ },
+ "28801-6": {
+  "project": "51 Cator Ave",
+  "homes": 2.0,
+  "share": 1
+ },
+ "5804-26.02": {
+  "project": "70 Jefferson Ave",
+  "homes": 2.0,
+  "share": 1
+ },
+ "11804-1": {
+  "project": "355 Sip Ave",
+  "homes": 1.0,
+  "share": 1
+ },
+ "14505-1": {
+  "project": "55 Hudson St",
+  "homes": 1017.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "11603-51.01": {
+  "project": "99 PROVOST ST.",
+  "homes": 802.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "9501-23": {
+  "project": "The Journal (One Journal Square), tower two",
+  "homes": 757.0,
+  "share": 1,
+  "finished": "2025"
+ },
+ "7903-20.01": {
+  "project": "The Greyson (25 Cottage St)",
+  "homes": 622.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "9501-18": {
+  "project": "505 Summit (499-505 Summit Ave)",
+  "homes": 605.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "7903-17.01": {
+  "project": "35-43 Cottage St",
+  "homes": 576.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "21504-4.04": {
+  "project": "189 Phillip St (Aviva)",
+  "homes": 500.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "9301-30.01": {
+  "project": "1075 WEST SIDE AVE.",
+  "homes": 477.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "6903-2.01": {
+  "project": "Hudson House West (325 Fifteenth St, 27 stories)",
+  "homes": 338.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "22103-5.01": {
+  "project": "301 West Side Ave",
+  "homes": 202.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "6701-21.01": {
+  "project": "Singh Tower, 626 Summit Ave",
+  "homes": 202.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "9405-11.01": {
+  "project": "96-110 Tonnele Ave",
+  "homes": 197.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "21801-2": {
+  "project": "3 Acres phase 2 (70 Mallory Ave)",
+  "homes": 189.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "21801-3": {
+  "project": "3 Acres phase 2 (70 Mallory Ave)",
+  "homes": 189.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "18206-10": {
+  "project": "851-859 Communipaw Avenue",
+  "homes": 90.0,
+  "share": 1,
+  "finished": "2025"
+ },
+ "18206-8": {
+  "project": "851-859 Communipaw Avenue",
+  "homes": 90.0,
+  "share": 1,
+  "finished": "2025"
+ },
+ "18206-8.01": {
+  "project": "851-859 Communipaw Avenue",
+  "homes": 90.0,
+  "share": 1,
+  "finished": "2025"
+ },
+ "18206-9": {
+  "project": "851-859 Communipaw Avenue",
+  "homes": 90.0,
+  "share": 1,
+  "finished": "2025"
+ },
+ "9802-35.01": {
+  "project": "387 EIGHTH ST.",
+  "homes": 75.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "17003-36": {
+  "project": "500-510 Communipaw Avenue and 22 Park street",
+  "homes": 71.0,
+  "share": 1,
+  "finished": "2025"
+ },
+ "17003-37": {
+  "project": "500-510 Communipaw Avenue and 22 Park street",
+  "homes": 71.0,
+  "share": 1,
+  "finished": "2025"
+ },
+ "17003-38": {
+  "project": "500-510 Communipaw Avenue and 22 Park street",
+  "homes": 71.0,
+  "share": 1,
+  "finished": "2025"
+ },
+ "17003-39": {
+  "project": "500-510 Communipaw Avenue and 22 Park street",
+  "homes": 71.0,
+  "share": 1,
+  "finished": "2025"
+ },
+ "17003-40": {
+  "project": "500-510 Communipaw Avenue and 22 Park street",
+  "homes": 71.0,
+  "share": 1,
+  "finished": "2025"
+ },
+ "17003-8": {
+  "project": "500-510 Communipaw Avenue and 22 Park street",
+  "homes": 71.0,
+  "share": 1,
+  "finished": "2025"
+ },
+ "17003-8.01": {
+  "project": "500-510 Communipaw Avenue and 22 Park street",
+  "homes": 71.0,
+  "share": 1,
+  "finished": "2025"
+ },
+ "23802-1.01": {
+  "project": "176 WEST SIDE AVE.",
+  "homes": 67.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "18206-5": {
+  "project": "869-877 Communipaw Avenue",
+  "homes": 65.0,
+  "share": 1,
+  "finished": "2025"
+ },
+ "18206-5.01": {
+  "project": "869-877 Communipaw Avenue",
+  "homes": 65.0,
+  "share": 1,
+  "finished": "2025"
+ },
+ "18206-6": {
+  "project": "869-877 Communipaw Avenue",
+  "homes": 65.0,
+  "share": 1,
+  "finished": "2025"
+ },
+ "18206-7": {
+  "project": "869-877 Communipaw Avenue",
+  "homes": 65.0,
+  "share": 1,
+  "finished": "2025"
+ },
+ "16203-1.01": {
+  "project": "136 DELAWARE AVE.",
+  "homes": 54.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "7902-51.01": {
+  "project": "42-46 Cottage Street",
+  "homes": 45.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "12701-8.01": {
+  "project": "303-311 First Street",
+  "homes": 43.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "12203-57.01": {
+  "project": "72-76 Vroom St",
+  "homes": 42.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "17206-12": {
+  "project": "475 Communipaw Avenue",
+  "homes": 40.0,
+  "share": 1,
+  "finished": "2025"
+ },
+ "13204-61": {
+  "project": "146-152 Glenwood Ave",
+  "homes": 23.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "13204-50": {
+  "project": "104 Glenwood Ave",
+  "homes": 21.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "29504-36": {
+  "project": "40 Lembeck Avenue",
+  "homes": 17.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "15003-17": {
+  "project": "101 STORMS AVE.",
+  "homes": 14.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "2205-15": {
+  "project": "166 HANCOCK AVE.",
+  "homes": 13.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "5804-29": {
+  "project": "158 Oakland Avenue",
+  "homes": 10.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "10601-20": {
+  "project": "72 Tonnele Avenue",
+  "homes": 7.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "16902-33": {
+  "project": "10 Brinkerhoff Street",
+  "homes": 7.0,
+  "share": 1,
+  "finished": "2025"
+ },
+ "2602-19": {
+  "project": "3447 Kennedy Blvd.",
+  "homes": 4.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "4504-32": {
+  "project": "335 Palisade Ave",
+  "homes": 4.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "14202-22": {
+  "project": "215 Warren Street",
+  "homes": 4.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "3001-10": {
+  "project": "485 Palisade Avenue",
+  "homes": 4.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "2203-2.01": {
+  "project": "192 Cambridge Avenue",
+  "homes": 4.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "14101-12": {
+  "project": "225 Montgomery Street",
+  "homes": 3.0,
+  "share": 1,
+  "finished": "2026"
+ },
+ "19901-41": {
+  "project": "99 VAN HORNE ST.",
+  "homes": 2.0,
+  "share": 1,
+  "finished": "2026"
+ }
+}

@@ -1,0 +1,4002 @@
+[
+ {
+  "keys": [
+   "15004-40",
+   "15004-41",
+   "15004-42"
+  ],
+  "units": 20,
+  "stories": 5,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P19-171"
+  ],
+  "addr": "16-20 Nevin Street",
+  "last": "2021-Jan-5",
+  "built": false
+ },
+ {
+  "keys": [
+   "9501-23"
+  ],
+  "units": 966,
+  "stories": 52,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P20-143"
+  ],
+  "addr": "10 Journal Square",
+  "last": "2021-Jan-5",
+  "built": true,
+  "note": "Nov 5 2026: built. The Journal (One Journal Square) tower one + podium, 966 homes, opened 2024; tower two (757) 2025"
+ },
+ {
+  "keys": [
+   "28904-12",
+   "28904-13"
+  ],
+  "units": 7,
+  "stories": null,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P20-072",
+   "P2024-0047"
+  ],
+  "addr": "370-372 Princeton Avenue",
+  "last": "2024-May-7",
+  "built": false
+ },
+ {
+  "keys": [
+   "7302-55.01",
+   "7302-55.02"
+  ],
+  "units": 1723,
+  "stories": null,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P20-058",
+   "P2025-0026"
+  ],
+  "addr": "2 Sixth Street",
+  "last": "2026-Mar-24",
+  "built": false
+ },
+ {
+  "keys": [
+   "6304-4.01",
+   "6304-4.02"
+  ],
+  "units": 373,
+  "stories": 12,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P20-134",
+   "P20-135"
+  ],
+  "addr": "3085 Kennedy Boulevard",
+  "last": "2021-May-18",
+  "built": false
+ },
+ {
+  "keys": [
+   "3902-35.01"
+  ],
+  "units": 9,
+  "stories": 4,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P20-087",
+   "P2024-0070"
+  ],
+  "addr": "415 Palisade Avenue",
+  "last": "2025-Jan-28",
+  "built": false
+ },
+ {
+  "keys": [
+   "11001-6"
+  ],
+  "units": 16,
+  "stories": 5,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P20-117"
+  ],
+  "addr": "325-329 Newark Avenue",
+  "last": "2023-Jul-25",
+  "built": false
+ },
+ {
+  "keys": [
+   "12107-27",
+   "12107-28"
+  ],
+  "units": 16,
+  "stories": 5,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P20-090",
+   "P2023-0087"
+  ],
+  "addr": "150 Vroom Street",
+  "last": "2024-Aug-20",
+  "built": false
+ },
+ {
+  "keys": [
+   "13905-11"
+  ],
+  "units": 3,
+  "stories": 4,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P20-091"
+  ],
+  "addr": "89 Bright Street",
+  "last": "2021-May-4",
+  "built": false
+ },
+ {
+  "keys": [
+   "24101-10"
+  ],
+  "units": 4,
+  "stories": 4,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P20-131"
+  ],
+  "addr": "249 Bergen Avenue",
+  "last": "2021-Jul-6",
+  "built": false
+ },
+ {
+  "keys": [
+   "19003-18"
+  ],
+  "units": 6,
+  "stories": 6,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P19-169"
+  ],
+  "addr": "278 Pine Street",
+  "last": "2021-Jun-8",
+  "built": false
+ },
+ {
+  "keys": [
+   "7903-20.01"
+  ],
+  "units": 669,
+  "stories": 29,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P20-172",
+   "P20-176"
+  ],
+  "addr": "11, 17, 19, 21, 23, 25-29 Cottage Street",
+  "last": "2022",
+  "built": true,
+  "note": "The Greyson (25 Cottage St, 622 homes as built) welcomed its first residents in 2026; the Oct 2025 tax roll still lists a partial building"
+ },
+ {
+  "keys": [
+   "9404-33"
+  ],
+  "units": 12,
+  "stories": 4,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P21-065"
+  ],
+  "addr": "810 Pavonia Avenue",
+  "last": "2021-Jul-20",
+  "built": false
+ },
+ {
+  "keys": [
+   "12308-12",
+   "12308-13"
+  ],
+  "units": 188,
+  "stories": 19,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P21-026"
+  ],
+  "addr": "165-169 & 173 Academy Street",
+  "last": "2026-May-12",
+  "built": false
+ },
+ {
+  "keys": [
+   "27001-13"
+  ],
+  "units": 50,
+  "stories": 6,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P21-003"
+  ],
+  "addr": "1-5 MLK Drive",
+  "last": "2021-Aug-10",
+  "built": false
+ },
+ {
+  "keys": [
+   "11303-18"
+  ],
+  "units": 4,
+  "stories": 3,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P20-101"
+  ],
+  "addr": "211 Fifth Street",
+  "last": "2021-Aug-10",
+  "built": false
+ },
+ {
+  "keys": [
+   "16701-24.01"
+  ],
+  "units": 22,
+  "stories": 5,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P21-059"
+  ],
+  "addr": "143-145 Monticello Ave",
+  "last": "2021-Sep-14",
+  "built": false
+ },
+ {
+  "keys": [
+   "8101-10",
+   "8101-11",
+   "8101-9"
+  ],
+  "units": 584,
+  "stories": 27,
+  "status": "approved 2026-Jul-14",
+  "cases": [
+   "P20-168"
+  ],
+  "addr": "417-427 Hoboken Avenue",
+  "last": "2026-Jul-14",
+  "built": false,
+  "note": "Approved unanimously by the Planning Board Jul 14, 2026: 584 homes, 27 stories (Jersey Digs, Jul 20, 2026; YIMBY, Aug 2026)"
+ },
+ {
+  "keys": [
+   "23404-30"
+  ],
+  "units": 18,
+  "stories": 5,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2026-0012",
+   "P21-013"
+  ],
+  "addr": "241 M.L. King Drive",
+  "last": "2026-Mar-31",
+  "built": false
+ },
+ {
+  "keys": [
+   "19001-3",
+   "19001-4",
+   "19001-5"
+  ],
+  "units": 35,
+  "stories": 6,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P20-140"
+  ],
+  "addr": "341 Johnston Avenue",
+  "last": "2021-Sep-28",
+  "built": false
+ },
+ {
+  "keys": [
+   "17506-11"
+  ],
+  "units": 55,
+  "stories": 8,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P2025-0106",
+   "P21-069",
+   "P22-211"
+  ],
+  "addr": "342 Johnston Avenue",
+  "last": "2026-Jul-28",
+  "built": true
+ },
+ {
+  "keys": [
+   "10701-4"
+  ],
+  "units": 50,
+  "stories": 8,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P20-114"
+  ],
+  "addr": "900 Bergen Avenue",
+  "last": "2024-Aug-20",
+  "built": false
+ },
+ {
+  "keys": [
+   "15003-20"
+  ],
+  "units": 16,
+  "stories": 5,
+  "status": "approved (tax roll lists proposed building)",
+  "cases": [
+   "P20-166",
+   "P2025-0246"
+  ],
+  "addr": "250 Fairmount Ave",
+  "last": "2026-Aug-25",
+  "built": false
+ },
+ {
+  "keys": [
+   "6002-8"
+  ],
+  "units": 139,
+  "stories": 10,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2023-0018",
+   "P21-061"
+  ],
+  "addr": "659 Grove Street",
+  "last": "2025-Apr-8",
+  "built": false
+ },
+ {
+  "keys": [
+   "6101-2"
+  ],
+  "units": 108,
+  "stories": 10,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2023-0017",
+   "P21-066"
+  ],
+  "addr": "650 Grove Street",
+  "last": "2026-Mar-31",
+  "built": false
+ },
+ {
+  "keys": [
+   "22605-1"
+  ],
+  "units": 25,
+  "stories": 6,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P21-072"
+  ],
+  "addr": "336-342 MLK Drive",
+  "last": "2021-Nov-23",
+  "built": false
+ },
+ {
+  "keys": [
+   "20201-29"
+  ],
+  "units": 4,
+  "stories": null,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P21-103"
+  ],
+  "addr": "355 Communipaw Avenue",
+  "last": "2022-Jan-4",
+  "built": false
+ },
+ {
+  "keys": [
+   "15802-37"
+  ],
+  "units": 39,
+  "stories": 6,
+  "status": "approved Jan 4, 2022",
+  "cases": [
+   "P20-169"
+  ],
+  "addr": "62-68 Monitor Street",
+  "last": "2022-Jan-4",
+  "built": false,
+  "note": "block is 15802, not 18502 (84 Sackett St)"
+ },
+ {
+  "keys": [
+   "15603-7"
+  ],
+  "units": 24,
+  "stories": 6,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P21-043"
+  ],
+  "addr": "399-401 Halladay Street",
+  "last": "2022-Jan-4",
+  "built": true
+ },
+ {
+  "keys": [
+   "14705-1"
+  ],
+  "units": 28,
+  "stories": 5,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P21-055"
+  ],
+  "addr": "819 West Side Avenue",
+  "last": "2022-Jan-4",
+  "built": true
+ },
+ {
+  "keys": [
+   "25101-22"
+  ],
+  "units": 4,
+  "stories": null,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P21-068"
+  ],
+  "addr": "477 Ocean Avenue",
+  "last": "2022-Jan-4",
+  "built": false
+ },
+ {
+  "keys": [
+   "10503-30"
+  ],
+  "units": 4,
+  "stories": null,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P21-111"
+  ],
+  "addr": "88 Romaine Ave",
+  "last": "2022-Jan-4",
+  "built": false
+ },
+ {
+  "keys": [
+   "12308-9.01"
+  ],
+  "units": 71,
+  "stories": 6,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P20-093"
+  ],
+  "addr": "181-189 Academy Street",
+  "last": "2021-Feb-16",
+  "built": false
+ },
+ {
+  "keys": [
+   "7903-1.02"
+  ],
+  "units": 542,
+  "stories": 55,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P20-170",
+   "P2024-0210",
+   "P21-151"
+  ],
+  "addr": "2966 Kennedy Boulevard and 69 Cottage Street",
+  "last": "2025-May-6",
+  "built": false,
+  "note": "Imperial Tower: not built. The tax list carries the approved code (56S-154H-542U) without PROP, which the built check misread. Work stalled in 2024 a few floors above street level; $220M construction loan June 2026 (Jersey Digs, YIMBY)"
+ },
+ {
+  "keys": [
+   "13805-4",
+   "13805-5",
+   "13805-6",
+   "13805-7",
+   "13805-8"
+  ],
+  "units": 100,
+  "stories": 5,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P20-071"
+  ],
+  "addr": "58-60 Center Street; York Street; Colgate and York Street; and 214 Bright Street",
+  "last": "2021-Apr-6",
+  "built": false
+ },
+ {
+  "keys": [
+   "16803-75.01"
+  ],
+  "units": 22,
+  "stories": 5,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P20-145"
+  ],
+  "addr": "170-174 Monticello Ave",
+  "last": "2021-Apr-20",
+  "built": false,
+  "note": "under construction, expected to open 2027 (other chat, Dec 22, 2026); separate from 143-145 Monticello Ave (P21-059), which hasn't started"
+ },
+ {
+  "keys": [
+   "15005-1.01"
+  ],
+  "units": 304,
+  "stories": 10,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P19-082",
+   "P22-207"
+  ],
+  "addr": "220-238 Monticello Avenue, 221-227 Fairmount Avenue",
+  "last": "2023-Feb-7",
+  "built": false
+ },
+ {
+  "keys": [
+   "25603-3",
+   "25603-4"
+  ],
+  "units": 25,
+  "stories": 5,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P20-124"
+  ],
+  "addr": "124-126 Martin Luther King Drive",
+  "last": "2021-Apr-6",
+  "built": false
+ },
+ {
+  "keys": [
+   "11201-13"
+  ],
+  "units": 4,
+  "stories": 4,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P20-126"
+  ],
+  "addr": "301 Seventh Street",
+  "last": "2021-Apr-20",
+  "built": false
+ },
+ {
+  "keys": [
+   "22102-16"
+  ],
+  "units": 7,
+  "stories": 4,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P22-082"
+  ],
+  "addr": "169 Culver Avenue",
+  "last": "2023-Jan-24",
+  "built": false
+ },
+ {
+  "keys": [
+   "2402-1"
+  ],
+  "units": 10,
+  "stories": 5,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P21-107",
+   "P22-141"
+  ],
+  "addr": "10-14 South Street",
+  "last": "2023-Jan-10",
+  "built": true
+ },
+ {
+  "keys": [
+   "12203-57.01"
+  ],
+  "units": 42,
+  "stories": 7,
+  "status": "approved (tax roll lists proposed building)",
+  "cases": [
+   "P22-176"
+  ],
+  "addr": "72-76 Vroom Street",
+  "last": "2023-Jan-24",
+  "built": false
+ },
+ {
+  "keys": [
+   "16902-5.01"
+  ],
+  "units": 46,
+  "stories": null,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P22-059"
+  ],
+  "addr": "120 Monticello Avenue",
+  "last": "2023-Mar-7",
+  "built": false
+ },
+ {
+  "keys": [
+   "10802-25",
+   "10802-26",
+   "10802-27",
+   "10802-28",
+   "10802-29",
+   "10802-30",
+   "10802-31",
+   "10802-32"
+  ],
+  "units": 200,
+  "stories": 12,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2023-0062",
+   "P22-052",
+   "P22-081"
+  ],
+  "addr": "44-46 Newkirk Street",
+  "last": "2024-Apr-16",
+  "built": false
+ },
+ {
+  "keys": [
+   "11405-2.02"
+  ],
+  "units": 41,
+  "stories": 6,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P22-168"
+  ],
+  "addr": "157 Newark Ave and 324 Barrow Street",
+  "last": "2023-May-23",
+  "built": false
+ },
+ {
+  "keys": [
+   "9604-6"
+  ],
+  "units": 4,
+  "stories": null,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P23-008"
+  ],
+  "addr": "107 Magnolia Avenue",
+  "last": "2023-Jun-13",
+  "built": false
+ },
+ {
+  "keys": [
+   "8502-3"
+  ],
+  "units": 4,
+  "stories": 4,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P22-199"
+  ],
+  "addr": "352 Pavonia Avenue",
+  "last": "2023-Jun-13",
+  "built": false
+ },
+ {
+  "keys": [
+   "7903-47"
+  ],
+  "units": 6,
+  "stories": 3,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P22-229"
+  ],
+  "addr": "46 Van Reipen Avenue",
+  "last": "2023-May-23",
+  "built": false
+ },
+ {
+  "keys": [
+   "2602-19"
+  ],
+  "units": 4,
+  "stories": 4,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P23-012"
+  ],
+  "addr": "3447 Kennedy Blvd.",
+  "last": "2023-Jul-11",
+  "built": false
+ },
+ {
+  "keys": [
+   "19002-1"
+  ],
+  "units": 33,
+  "stories": 6,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P22-164"
+  ],
+  "addr": "337 Johnston Avenue",
+  "last": "2023-Jul-11",
+  "built": true
+ },
+ {
+  "keys": [
+   "15003-9"
+  ],
+  "units": 3,
+  "stories": 3,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P23-010"
+  ],
+  "addr": "119 Storms",
+  "last": "2023-Jul-25",
+  "built": false
+ },
+ {
+  "keys": [
+   "6005-10"
+  ],
+  "units": 322,
+  "stories": 19,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2024-0126",
+   "P22-127"
+  ],
+  "addr": "853 Jersey Avenue",
+  "last": "2025-Jul-29",
+  "built": false
+ },
+ {
+  "keys": [
+   "15003-17"
+  ],
+  "units": 14,
+  "stories": null,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P22-160"
+  ],
+  "addr": "101 Storms Avenue",
+  "last": "2023-Aug-8",
+  "built": false
+ },
+ {
+  "keys": [
+   "21102-48"
+  ],
+  "units": 3,
+  "stories": null,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P23-101"
+  ],
+  "addr": "57 Virginia Avenue",
+  "last": "2023-Jul-11",
+  "built": false
+ },
+ {
+  "keys": [
+   "21504-4.04"
+  ],
+  "units": 500,
+  "stories": 12,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P22-220"
+  ],
+  "addr": "225 Phillip Street",
+  "last": "2023-Jul-11",
+  "built": false
+ },
+ {
+  "keys": [
+   "9202-4.01"
+  ],
+  "units": 20,
+  "stories": 6,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2024-0002",
+   "P22-210"
+  ],
+  "addr": "27-29 Fayette Ave",
+  "last": "2024-Jun-11",
+  "built": false
+ },
+ {
+  "keys": [
+   "16802-67"
+  ],
+  "units": 8,
+  "stories": 4,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P23-090"
+  ],
+  "addr": "178 Monticello Ave",
+  "last": "2023-Aug-22",
+  "built": false
+ },
+ {
+  "keys": [
+   "9902-1"
+  ],
+  "units": 12,
+  "stories": 5,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P23-102"
+  ],
+  "addr": "306-310 Newark Ave",
+  "last": "2023-Jul-25",
+  "built": false
+ },
+ {
+  "keys": [
+   "10803-1",
+   "10803-2",
+   "10803-3",
+   "10803-4"
+  ],
+  "units": 67,
+  "stories": 6,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2024-0044",
+   "P23-098",
+   "P23-099"
+  ],
+  "addr": "17-25 Perrine Ave.",
+  "last": "2026-Apr-14",
+  "built": false
+ },
+ {
+  "keys": [
+   "13302-22"
+  ],
+  "units": 77,
+  "stories": 11,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2025-0071",
+   "P23-076"
+  ],
+  "addr": "829 Bergen Ave",
+  "last": "2025-Sep-23",
+  "built": false
+ },
+ {
+  "keys": [
+   "1402-3",
+   "1402-4"
+  ],
+  "units": 6,
+  "stories": null,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P22-215"
+  ],
+  "addr": "99-101 Graham St.",
+  "last": "2023-Sep-5",
+  "built": false
+ },
+ {
+  "keys": [
+   "7902-25.01"
+  ],
+  "units": 360,
+  "stories": 34,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P23-108"
+  ],
+  "addr": "693-701 Newark Ave.",
+  "last": "2023-Aug-22",
+  "built": false
+ },
+ {
+  "keys": [
+   "9401-7"
+  ],
+  "units": 6,
+  "stories": 4,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P23-056"
+  ],
+  "addr": "823 Newark Ave",
+  "last": "2023-Sep-19",
+  "built": false,
+  "note": "6 homes"
+ },
+ {
+  "keys": [
+   "2805-29",
+   "2805-30"
+  ],
+  "units": 10,
+  "stories": 5,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2023-0006"
+  ],
+  "addr": "421 Central Avenue",
+  "last": "2023-Sep-19",
+  "built": false
+ },
+ {
+  "keys": [
+   "10802-8"
+  ],
+  "units": 17,
+  "stories": 5,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P2025-0188",
+   "P23-067"
+  ],
+  "addr": "394 Summit Ave",
+  "last": "2025-Oct-7",
+  "built": false
+ },
+ {
+  "keys": [
+   "5103-10"
+  ],
+  "units": 14,
+  "stories": 8,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P22-140"
+  ],
+  "addr": "152 Ogden Avenue",
+  "last": "2024-Feb-20",
+  "built": false
+ },
+ {
+  "keys": [
+   "11101-10",
+   "11101-11"
+  ],
+  "units": 8,
+  "stories": 4,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P23-075"
+  ],
+  "addr": "319-321 Fourth Street",
+  "last": "2024-Apr-16",
+  "built": false
+ },
+ {
+  "keys": [
+   "7806-23"
+  ],
+  "units": 8,
+  "stories": null,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P22-206"
+  ],
+  "addr": "866 Newark Avenue",
+  "last": "2023-Feb-7",
+  "built": false
+ },
+ {
+  "keys": [
+   "7103-11",
+   "7103-2",
+   "7103-3",
+   "7103-4",
+   "7103-5",
+   "7103-6",
+   "7103-7",
+   "7103-8"
+  ],
+  "units": 613,
+  "stories": 17,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2024-0085",
+   "P23-062"
+  ],
+  "addr": "619 Marin Boulevard",
+  "last": "2024-Aug-6",
+  "built": false
+ },
+ {
+  "keys": [
+   "17905-18",
+   "17905-19",
+   "17905-20",
+   "17905-21",
+   "17905-22"
+  ],
+  "units": 59,
+  "stories": 6,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P23-092"
+  ],
+  "addr": "612-616 Communipaw Ave",
+  "last": "2024-Feb-20",
+  "built": false
+ },
+ {
+  "keys": [
+   "12308-6",
+   "12308-7"
+  ],
+  "units": 23,
+  "stories": 5,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P22-187"
+  ],
+  "addr": "191-193 Academy Street",
+  "last": "2024-May-7",
+  "built": false
+ },
+ {
+  "keys": [
+   "11107-6"
+  ],
+  "units": 7,
+  "stories": 5,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P23-020"
+  ],
+  "addr": "344 Second Street",
+  "last": "2026-Mar-24",
+  "built": false
+ },
+ {
+  "keys": [
+   "14705-10",
+   "14705-25",
+   "14705-6",
+   "14705-7",
+   "14705-8",
+   "14705-9"
+  ],
+  "units": 84,
+  "stories": 5,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P23-032"
+  ],
+  "addr": "791-805 West Side Avenue, 200 Delaware Avenue",
+  "last": "2024-Jun-11",
+  "built": false
+ },
+ {
+  "keys": [
+   "6001-8"
+  ],
+  "units": 51,
+  "stories": 10,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P22-189"
+  ],
+  "addr": "216 Palisade Ave",
+  "last": "2026-Apr-28",
+  "built": false
+ },
+ {
+  "keys": [
+   "22103-5.01"
+  ],
+  "units": 202,
+  "stories": 6,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P2024-0147",
+   "P22-069"
+  ],
+  "addr": "301 West Side Ave",
+  "last": "2025-Jul-29",
+  "built": false
+ },
+ {
+  "keys": [
+   "6701-21.01"
+  ],
+  "units": 209,
+  "stories": 29,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P2025-0085",
+   "P22-148"
+  ],
+  "addr": "622 Summit Ave.",
+  "last": "2025-Jun-24",
+  "built": false
+ },
+ {
+  "keys": [
+   "23802-1.01"
+  ],
+  "units": 67,
+  "stories": null,
+  "status": "approved; built 2026",
+  "cases": [
+   "P22-200"
+  ],
+  "addr": "176 West Side Avenue",
+  "last": "2023-Mar-21",
+  "built": true,
+  "note": "67 homes, 176 West Side Ave, built 2026. Was on 23801-1, which is 236 West Side Ave, another owner's property"
+ },
+ {
+  "keys": [
+   "15801-23.02",
+   "15801-23.05",
+   "15801-23.06",
+   "15801-23.07"
+  ],
+  "units": 106,
+  "stories": 12,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P22-077"
+  ],
+  "addr": "251-257 Grand Street",
+  "last": "2024-Mar-5",
+  "built": false
+ },
+ {
+  "keys": [
+   "21801-2",
+   "21801-3"
+  ],
+  "units": 189,
+  "stories": 6,
+  "status": "approved; built 2026",
+  "cases": [
+   "P21-119",
+   "P22-221"
+  ],
+  "addr": "70 Mallory Avenue",
+  "last": "2023-Apr-25",
+  "built": true,
+  "note": "3 Acres phase 2, 70 Mallory Ave, 189 homes: electrical and plumbing temporary-occupancy inspections passed Oct 2026. The tax list's 6S-F is the old industrial building it replaced"
+ },
+ {
+  "keys": [
+   "14105-5"
+  ],
+  "units": 3,
+  "stories": null,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P22-169"
+  ],
+  "addr": "288 Grand Street",
+  "last": "2023-Mar-14",
+  "built": false
+ },
+ {
+  "keys": [
+   "12204-23",
+   "12204-24"
+  ],
+  "units": 21,
+  "stories": 5,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P21-023"
+  ],
+  "addr": "236-238 Academy Street",
+  "last": "2023-Apr-25",
+  "built": false
+ },
+ {
+  "keys": [
+   "18602-8"
+  ],
+  "units": 20,
+  "stories": 5,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P23-022"
+  ],
+  "addr": "558 Communipaw Avenue CARRIED TO APRIL 4, 2023 MEETING WITH PRESERVATION OF NOTI",
+  "last": "2023-Apr-4",
+  "built": true
+ },
+ {
+  "keys": [
+   "14105-3"
+  ],
+  "units": 4,
+  "stories": 4,
+  "status": "approved (tax roll lists proposed building)",
+  "cases": [
+   "P21-165"
+  ],
+  "addr": "292 Grand Street",
+  "last": "2023-Apr-25",
+  "built": false
+ },
+ {
+  "keys": [
+   "20803-38.01"
+  ],
+  "units": 16,
+  "stories": null,
+  "status": "approved (tax roll lists proposed building)",
+  "cases": [
+   "P21-073"
+  ],
+  "addr": "403-405 West Side Ave",
+  "last": "2022-Jan-4",
+  "built": false
+ },
+ {
+  "keys": [
+   "15403-12.01"
+  ],
+  "units": 48,
+  "stories": 4,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P19-194",
+   "P2024-0176",
+   "P2025-0178"
+  ],
+  "addr": "632-652 Grand Street",
+  "last": "2025-Nov-25",
+  "built": false
+ },
+ {
+  "keys": [
+   "6003-1.01",
+   "6003-2.03"
+  ],
+  "units": 682,
+  "stories": 21,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P22-031",
+   "P22-032"
+  ],
+  "addr": "286 and 296 Coles Street",
+  "last": "2022-May-10",
+  "built": false
+ },
+ {
+  "keys": [
+   "10803-49"
+  ],
+  "units": 7,
+  "stories": 4,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P21-060"
+  ],
+  "addr": "26 Perrine Avenue",
+  "last": "2022-May-10",
+  "built": false
+ },
+ {
+  "keys": [
+   "21701-18",
+   "21701-19.01"
+  ],
+  "units": 338,
+  "stories": 8,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P21-120",
+   "P2026-0124"
+  ],
+  "addr": "212-230 Culver Avenue",
+  "last": "2026-Dec-8",
+  "built": false,
+  "note": "Dec 8, 2026 amended site plan (P2026-0124): 338 homes, down 27 from 365"
+ },
+ {
+  "keys": [
+   "4504-32"
+  ],
+  "units": 4,
+  "stories": 4,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P21-146"
+  ],
+  "addr": "335 Palisade Ave",
+  "last": "2022-May-24",
+  "built": false
+ },
+ {
+  "keys": [
+   "7903-17.01"
+  ],
+  "units": 576,
+  "stories": null,
+  "status": "approved (tax roll lists proposed building)",
+  "cases": [
+   "P22-029"
+  ],
+  "addr": "35-43 Cottage Street",
+  "last": "2022-May-24",
+  "built": false
+ },
+ {
+  "keys": [
+   "20201-22"
+  ],
+  "units": 4,
+  "stories": null,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P21-160"
+  ],
+  "addr": "278 Pacific Avenue",
+  "last": "2022-May-24",
+  "built": false
+ },
+ {
+  "keys": [
+   "20005-25.01"
+  ],
+  "units": 36,
+  "stories": null,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P22-022"
+  ],
+  "addr": "328 Pacific Ave",
+  "last": "2022-May-24",
+  "built": true
+ },
+ {
+  "keys": [
+   "19001-8"
+  ],
+  "units": 20,
+  "stories": null,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P21-030"
+  ],
+  "addr": "369-371 Whiton Street",
+  "last": "2026-Mar-10",
+  "built": false
+ },
+ {
+  "keys": [
+   "12303-2"
+  ],
+  "units": 20,
+  "stories": null,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P22-074"
+  ],
+  "addr": "16 Front Street",
+  "last": "2022-Jun-28",
+  "built": false
+ },
+ {
+  "keys": [
+   "17201-1"
+  ],
+  "units": 16,
+  "stories": 5,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P21-081"
+  ],
+  "addr": "743 Grand Street",
+  "last": "2025-Jan-28",
+  "built": false
+ },
+ {
+  "keys": [
+   "19003-1.02"
+  ],
+  "units": 87,
+  "stories": null,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P21-106"
+  ],
+  "addr": "99 Monitor Street",
+  "last": "2022-Jun-14",
+  "built": true
+ },
+ {
+  "keys": [
+   "7902-58"
+  ],
+  "units": 8,
+  "stories": 4,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2024-0034",
+   "P22-021"
+  ],
+  "addr": "54 Cottage St.",
+  "last": "2024-Sep-24",
+  "built": false
+ },
+ {
+  "keys": [
+   "15203-4",
+   "15203-5"
+  ],
+  "units": 23,
+  "stories": 5,
+  "status": "approved (tax roll lists proposed building)",
+  "cases": [
+   "P21-093"
+  ],
+  "addr": "85-87 Storms Ave",
+  "last": "2025-Oct-28",
+  "built": false
+ },
+ {
+  "keys": [
+   "14101-12"
+  ],
+  "units": 3,
+  "stories": 3,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P21-141"
+  ],
+  "addr": "225 Montgomery Street",
+  "last": "2022-Jul-12",
+  "built": false
+ },
+ {
+  "keys": [
+   "10601-27.01"
+  ],
+  "units": 26,
+  "stories": 5,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P2025-0195",
+   "P21-112"
+  ],
+  "addr": "833-835 Pavonia Avenue",
+  "last": "2025-Oct-28",
+  "built": false
+ },
+ {
+  "keys": [
+   "6303-2"
+  ],
+  "units": 4,
+  "stories": 4,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2023-0077",
+   "P22-065"
+  ],
+  "addr": "61 Liberty Ave",
+  "last": "2024-Jul-23",
+  "built": false
+ },
+ {
+  "keys": [
+   "12701-8.01"
+  ],
+  "units": 43,
+  "stories": 5,
+  "status": "approved (tax roll lists proposed building)",
+  "cases": [
+   "P20-085"
+  ],
+  "addr": "303-311 First Street",
+  "last": "2022-Aug-9",
+  "built": false
+ },
+ {
+  "keys": [
+   "11603-28",
+   "11603-30",
+   "11603-31.03",
+   "11603-31.04",
+   "11603-31.05"
+  ],
+  "units": 1606,
+  "stories": null,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P2023-0097",
+   "P2025-0096",
+   "P22-094"
+  ],
+  "addr": "200 Greene Street (185,195,215 Hudson Street)",
+  "last": "2025-Oct-7",
+  "built": false
+ },
+ {
+  "keys": [
+   "7701-5"
+  ],
+  "units": 56,
+  "stories": null,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P19-195",
+   "P2025-0171"
+  ],
+  "addr": "50 Dey St",
+  "last": "2025-Oct-7",
+  "built": false
+ },
+ {
+  "keys": [
+   "7903-32.01"
+  ],
+  "units": 35,
+  "stories": 7,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P22-105"
+  ],
+  "addr": "14-18 Van Reipen Avenue",
+  "last": "2026-Apr-28",
+  "built": false
+ },
+ {
+  "keys": [
+   "22605-32"
+  ],
+  "units": 28,
+  "stories": 6,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P21-046"
+  ],
+  "addr": "326-330 MLK Drive",
+  "last": "2022-Aug-9",
+  "built": true
+ },
+ {
+  "keys": [
+   "14705-11"
+  ],
+  "units": 5,
+  "stories": null,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P22-050"
+  ],
+  "addr": "789 Westside Avenue",
+  "last": "2022-Aug-23",
+  "built": false
+ },
+ {
+  "keys": [
+   "6902-27"
+  ],
+  "units": 246,
+  "stories": 7,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P22-030"
+  ],
+  "addr": "535 Monmouth Street",
+  "last": "2026-Sep-29",
+  "built": false
+ },
+ {
+  "keys": [
+   "9501-18"
+  ],
+  "units": 607,
+  "stories": 53,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P21-144"
+  ],
+  "addr": "499-501 Summit Avenue",
+  "last": "2025-Jul-15",
+  "built": true
+ },
+ {
+  "keys": [
+   "11603-51.01"
+  ],
+  "units": 802,
+  "stories": 60,
+  "status": "approved (tax roll lists proposed building)",
+  "cases": [
+   "P22-097"
+  ],
+  "addr": "400-420 Marin Boulevard",
+  "last": "2022-Oct-25",
+  "built": true,
+  "note": "The Everton (99 Provost St, 802 homes) opened fall 2026; the Oct 2025 tax roll still lists it as proposed"
+ },
+ {
+  "keys": [
+   "14505-1"
+  ],
+  "units": 1017,
+  "stories": 58,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P22-108"
+  ],
+  "addr": "55 Hudson Street",
+  "last": "2024-Jul-9",
+  "built": false
+ },
+ {
+  "keys": [
+   "21901.01-4.01",
+   "21901.01-5.01",
+   "21901.01-6.01"
+  ],
+  "units": 380,
+  "stories": 13,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2023-0014",
+   "P22-057"
+  ],
+  "addr": "Kellogg Street",
+  "last": "2026-Aug-25",
+  "built": false
+ },
+ {
+  "keys": [
+   "11507-4"
+  ],
+  "units": 5,
+  "stories": 3,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P22-083"
+  ],
+  "addr": "195 Bay Street",
+  "last": "2022-Oct-11",
+  "built": false
+ },
+ {
+  "keys": [
+   "24602-1"
+  ],
+  "units": 158,
+  "stories": 8,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P22-147"
+  ],
+  "addr": "405 Route 440",
+  "last": "2022-Oct-11",
+  "built": false
+ },
+ {
+  "keys": [
+   "14202-22"
+  ],
+  "units": 4,
+  "stories": 4,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P21-153"
+  ],
+  "addr": "215 Warren Street",
+  "last": "2022-Nov-15",
+  "built": false
+ },
+ {
+  "keys": [
+   "6902-29"
+  ],
+  "units": 54,
+  "stories": 7,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P22-151"
+  ],
+  "addr": "367 10th street",
+  "last": "2022-Oct-25",
+  "built": false
+ },
+ {
+  "keys": [
+   "4404-3"
+  ],
+  "units": 8,
+  "stories": 5,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P2024-0222",
+   "P2026-0067",
+   "P22-116"
+  ],
+  "addr": "252 Central Ave",
+  "last": "2026-Jun-9",
+  "built": false
+ },
+ {
+  "keys": [
+   "3701-34"
+  ],
+  "units": 8,
+  "stories": 5,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P22-117"
+  ],
+  "addr": "253 Central Avenue",
+  "last": "2022-Nov-15",
+  "built": false
+ },
+ {
+  "keys": [
+   "20303-21"
+  ],
+  "units": 4,
+  "stories": null,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P22-092"
+  ],
+  "addr": "279 Communipaw Avenue",
+  "last": "2025-Sep-9",
+  "built": false
+ },
+ {
+  "keys": [
+   "17403-1",
+   "17403-2"
+  ],
+  "units": 35,
+  "stories": 6,
+  "status": "prior approval; under construction",
+  "cases": [
+   "P2024-0173",
+   "P21-149"
+  ],
+  "addr": "359 Johnston Avenue",
+  "last": "2025-Jun-24",
+  "built": false,
+  "note": "under construction: 6 stories, 35 homes; construction permit May 19, 2026 (tenant research, Dec 22, 2026)"
+ },
+ {
+  "keys": [
+   "9403-16",
+   "9403-16.01"
+  ],
+  "units": 400,
+  "stories": 28,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P22-014"
+  ],
+  "addr": "80 Journal Square",
+  "last": "2022-Dec-13",
+  "built": false,
+  "note": "lot 16.01 (the main lot) added; only the sliver, lot 16, had been matched"
+ },
+ {
+  "keys": [
+   "17905-23"
+  ],
+  "units": 8,
+  "stories": 4,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P2024-0110",
+   "P22-053"
+  ],
+  "addr": "610 Comunipaw Ave",
+  "last": "2025-Jan-28",
+  "built": false,
+  "note": "amended to 8 homes"
+ },
+ {
+  "keys": [
+   "9404-25.01",
+   "9404-27"
+  ],
+  "units": 35,
+  "stories": 6,
+  "status": "approved (tax roll lists proposed building)",
+  "cases": [
+   "P2025-0137",
+   "P21-132"
+  ],
+  "addr": "822-826 Pavonia Avenue",
+  "last": "2026-Jul-14",
+  "built": false
+ },
+ {
+  "keys": [
+   "11010-4"
+  ],
+  "units": 4,
+  "stories": 5,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2024-0196",
+   "P21-097"
+  ],
+  "addr": "270-272 Newark Ave",
+  "last": "2025-Aug-12",
+  "built": false
+ },
+ {
+  "keys": [
+   "18801-5"
+  ],
+  "units": 30,
+  "stories": 4,
+  "status": "approved (tax roll lists proposed building)",
+  "cases": [
+   "P21-002"
+  ],
+  "addr": "25 Clinton Avenue",
+  "last": "2022-Feb-15",
+  "built": false
+ },
+ {
+  "keys": [
+   "9405-11.01"
+  ],
+  "units": 197,
+  "stories": 13,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P21-147"
+  ],
+  "addr": "96-110 Tonnele Avenue",
+  "last": "2022-Mar-8",
+  "built": false
+ },
+ {
+  "keys": [
+   "12704-15"
+  ],
+  "units": 50,
+  "stories": null,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P2025-0046",
+   "P2025-0187",
+   "P22-001"
+  ],
+  "addr": "165 Newark Ave",
+  "last": "2025-Nov-25",
+  "built": false,
+  "note": "amended from 51 to 50 homes"
+ },
+ {
+  "keys": [
+   "6701-6.01"
+  ],
+  "units": 524,
+  "stories": 28,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P2025-0061",
+   "P22-005"
+  ],
+  "addr": "414-432 Hoboken Avenue",
+  "last": "2025-May-6",
+  "built": false,
+  "note": "Namdar Group bought the site for $26M (Sep 2026) and filed a 1,401-home, two 50-story tower plan with 30 hotel rooms, no PILOT (Better Blocks NJ, Nov 23, 2026); the approved 524 homes are counted until the larger plan is approved"
+ },
+ {
+  "keys": [
+   "11002-6",
+   "11002-7"
+  ],
+  "units": 9,
+  "stories": 4,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2023-0043"
+  ],
+  "addr": "373 Fourth Street",
+  "last": "2025-Jan-28",
+  "built": false
+ },
+ {
+  "keys": [
+   "10404-4.01"
+  ],
+  "units": 11,
+  "stories": 3,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2024-0120"
+  ],
+  "addr": "23 Marion Place",
+  "last": "2025-Feb-25",
+  "built": false
+ },
+ {
+  "keys": [
+   "9403-14"
+  ],
+  "units": 657,
+  "stories": 28,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2024-0127"
+  ],
+  "addr": "1 Journal Square Plaza aka 2965 Kennedy Boulevard",
+  "last": "2025-May-6",
+  "built": false
+ },
+ {
+  "keys": [
+   "17505-10",
+   "17505-11"
+  ],
+  "units": 30,
+  "stories": 5,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P2023-0055"
+  ],
+  "addr": "326 Johnston Avenue",
+  "last": "2025-Feb-4",
+  "built": false,
+  "note": "one 30-home building across both lots (approved 2023; 3 affordable homes proposed in AF-2024-0005); was 44 homes / 5 stories from the agenda text (tenant research, Dec 22, 2026)"
+ },
+ {
+  "keys": [
+   "21305-12"
+  ],
+  "units": 10,
+  "stories": 3,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2023-0024"
+  ],
+  "addr": "285 Forrest Street",
+  "last": "2025-Jan-28",
+  "built": false,
+  "note": "10 homes, 1 affordable"
+ },
+ {
+  "keys": [
+   "11004-6"
+  ],
+  "units": 21,
+  "stories": 5,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2024-0119"
+  ],
+  "addr": "285 Newark Ave",
+  "last": "2025-Jan-28",
+  "built": false
+ },
+ {
+  "keys": [
+   "7902-22",
+   "7902-23",
+   "7902-24",
+   "7902-46",
+   "7902-47",
+   "7902-48",
+   "7902-49",
+   "7902-50"
+  ],
+  "units": 648,
+  "stories": 27,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2024-0006"
+  ],
+  "addr": "38 Cottage Street",
+  "last": "2025-Jan-28",
+  "built": false,
+  "note": "648 homes approved Jan 28, 2025. A larger plan (P2026-0119, 1,033 homes, 47 stories) is pending and not counted (user, Dec 23, 2026)"
+ },
+ {
+  "keys": [
+   "2401-14",
+   "2401-15",
+   "2401-16"
+  ],
+  "units": 11,
+  "stories": null,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2024-0124"
+  ],
+  "addr": "538 Palisade Ave",
+  "last": "2025-Feb-25",
+  "built": false
+ },
+ {
+  "keys": [
+   "11106-7"
+  ],
+  "units": 4,
+  "stories": 4,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2024-0158"
+  ],
+  "addr": "305 Third St",
+  "last": "2025-Jul-29",
+  "built": false
+ },
+ {
+  "keys": [
+   "16301-65"
+  ],
+  "units": 135,
+  "stories": null,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P23-024"
+  ],
+  "addr": "772-788 West Side Avenue",
+  "last": "2026-Mar-31",
+  "built": false
+ },
+ {
+  "keys": [
+   "30101-3"
+  ],
+  "units": 8,
+  "stories": 4,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2024-0207"
+  ],
+  "addr": "89 Neptune Ave",
+  "last": "2025-Jun-24",
+  "built": false
+ },
+ {
+  "keys": [
+   "3304-46"
+  ],
+  "units": 4,
+  "stories": 3,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P2024-0139"
+  ],
+  "addr": "285 Liberty Ave",
+  "last": "2025-Jul-15",
+  "built": false
+ },
+ {
+  "keys": [
+   "14701-5"
+  ],
+  "units": 4,
+  "stories": 3,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2024-0165"
+  ],
+  "addr": "221 \u2013 223 Nunda Ave",
+  "last": "2025-Jun-24",
+  "built": false
+ },
+ {
+  "keys": [
+   "9301-17",
+   "9301-4"
+  ],
+  "units": 321,
+  "stories": 15,
+  "status": "approved (news)",
+  "cases": [
+   "P2024-0208"
+  ],
+  "addr": "158 Van Wagenen Ave",
+  "last": "2025-Jun-24",
+  "built": false,
+  "note": "166 Van Wagenen Ave, 321 homes (32 affordable), approved (YIMBY Oct 2026)"
+ },
+ {
+  "keys": [
+   "30003-28"
+  ],
+  "units": 16,
+  "stories": null,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2024-0035"
+  ],
+  "addr": "135 Garfield Avenue",
+  "last": "2025-May-27",
+  "built": false
+ },
+ {
+  "keys": [
+   "15302-1",
+   "15302-47"
+  ],
+  "units": 64,
+  "stories": 7,
+  "status": "approved May 27, 2025",
+  "cases": [
+   "P2024-0200"
+  ],
+  "addr": "146 Summit Avenue",
+  "last": "2025-May-27",
+  "built": false,
+  "note": "the site runs through to 57 Clifton Pl (lot 47, same owner; Jersey Digs gives 0.23 acres)"
+ },
+ {
+  "keys": [
+   "27503-15"
+  ],
+  "units": 168,
+  "stories": null,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2024-0182"
+  ],
+  "addr": "200 Chapel Avenue",
+  "last": "2026-Jun-16",
+  "built": false
+ },
+ {
+  "keys": [
+   "5704-3",
+   "5704-4"
+  ],
+  "units": 14,
+  "stories": 5,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0052"
+  ],
+  "addr": "109 Beacon Ave.",
+  "last": "2025-Jul-15",
+  "built": false
+ },
+ {
+  "keys": [
+   "14106-37"
+  ],
+  "units": 4,
+  "stories": 4,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P2024-0117"
+  ],
+  "addr": "24 Bright St",
+  "last": "2025-Sep-23",
+  "built": false,
+  "pending": true,
+  "note": "the cited case is a voided application on another lot (4601-42); no decision found for 24 Bright St"
+ },
+ {
+  "keys": [
+   "22101-29",
+   "22101-30"
+  ],
+  "units": 9,
+  "stories": 4,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P2024-0242"
+  ],
+  "addr": "194 & 196 Culver Avenue",
+  "last": "2025-Aug-26",
+  "built": false
+ },
+ {
+  "keys": [
+   "15401-12",
+   "15401-13",
+   "15401-14",
+   "15401-15",
+   "15401-16",
+   "15401-17",
+   "15401-18",
+   "15401-19",
+   "15401-20",
+   "15401-21",
+   "15401-22",
+   "15401-23",
+   "15401-24",
+   "15401-25"
+  ],
+  "units": 235,
+  "stories": null,
+  "status": "approved (Oct 2025)",
+  "cases": [
+   "P2023-0107"
+  ],
+  "addr": "590 Grand Street",
+  "last": "2025-Oct-7",
+  "built": false,
+  "homes_under_way": 60,
+  "note": "Mecca: three buildings, 235 homes (24 affordable), approved October 2025. Building 1 (6 stories, 60 homes, two shops) is under construction: foundation permit May 22, 2026, construction permit Oct 2, 2026. No building permits found for the other two (tenant research, Dec 22, 2026)"
+ },
+ {
+  "keys": [
+   "20102-67",
+   "20102-68"
+  ],
+  "units": 4,
+  "stories": null,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2024-0227"
+  ],
+  "addr": "209 Halladay Street",
+  "last": "2025-Jun-24",
+  "built": false
+ },
+ {
+  "keys": [
+   "20902-85"
+  ],
+  "units": 264,
+  "stories": 6,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P2023-0047",
+   "P2025-0203"
+  ],
+  "addr": "49-51 Morton Place",
+  "last": "2025-Oct-28",
+  "built": false
+ },
+ {
+  "keys": [
+   "14105-2"
+  ],
+  "units": 4,
+  "stories": null,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2024-0218"
+  ],
+  "addr": "294 Grand Street",
+  "last": "2025-Aug-12",
+  "built": false
+ },
+ {
+  "keys": [
+   "13801-8"
+  ],
+  "units": 16,
+  "stories": 5,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P2024-0102"
+  ],
+  "addr": "111 Colden Street",
+  "last": "2025-Jun-24",
+  "built": false
+ },
+ {
+  "keys": [
+   "10201-3",
+   "10201-4"
+  ],
+  "units": 35,
+  "stories": null,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P2023-0099"
+  ],
+  "addr": "133 Logan Avenue",
+  "last": "2025-Aug-12",
+  "built": false
+ },
+ {
+  "keys": [
+   "15002-8.01"
+  ],
+  "units": 36,
+  "stories": 5,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P2025-0043"
+  ],
+  "addr": null,
+  "last": "2025-Oct-7",
+  "built": false
+ },
+ {
+  "keys": [
+   "30101-33.01"
+  ],
+  "units": 14,
+  "stories": 4,
+  "status": "approved (tax roll lists proposed building)",
+  "cases": [
+   "P2024-0112",
+   "P2024-0113"
+  ],
+  "addr": "90 Ocean Avenue",
+  "last": "2026-Mar-31",
+  "built": false
+ },
+ {
+  "keys": [
+   "11402-26"
+  ],
+  "units": 4,
+  "stories": 4,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P2024-0215"
+  ],
+  "addr": "230 First Street",
+  "last": "2026-Jan-13",
+  "built": false
+ },
+ {
+  "keys": [
+   "19401-19.05"
+  ],
+  "units": 23,
+  "stories": 4,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P2025-0038"
+  ],
+  "addr": "427 Bergen Ave",
+  "last": "2026-Jan-13",
+  "built": false
+ },
+ {
+  "keys": [
+   "9203-1",
+   "9203-2",
+   "9203-4"
+  ],
+  "units": 490,
+  "stories": 15,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2024-0219"
+  ],
+  "addr": "115 Giles Ave",
+  "last": "2026-Feb-10",
+  "built": false
+ },
+ {
+  "keys": [
+   "6102-1"
+  ],
+  "units": 542,
+  "stories": 17,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2024-0236"
+  ],
+  "addr": "660 Grove St",
+  "last": "2025-Oct-7",
+  "built": false
+ },
+ {
+  "keys": [
+   "4701-46"
+  ],
+  "units": 5,
+  "stories": null,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0091"
+  ],
+  "addr": "69 Lake Street",
+  "last": "2026-May-12",
+  "built": false
+ },
+ {
+  "keys": [
+   "19901.01-1"
+  ],
+  "units": 170,
+  "stories": 6,
+  "status": "approved (building permit B-26-1597, Nov 5, 2026)",
+  "cases": [
+   "P2025-0039"
+  ],
+  "addr": "87 Van Horne Street",
+  "last": "2026-Jan-27",
+  "built": false,
+  "note": "170 homes, 18 affordable on site (Bk 9873 Pg 784; the 65 Woodward St agreement). A sale may be pending: notice of settlement recorded Dec 11, 2026"
+ },
+ {
+  "keys": [
+   "2605-40"
+  ],
+  "units": 8,
+  "stories": 3,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0025"
+  ],
+  "addr": "114 Lincoln Street",
+  "last": "2026-Jan-13",
+  "built": false
+ },
+ {
+  "keys": [
+   "1202-15"
+  ],
+  "units": 5,
+  "stories": 3,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0083"
+  ],
+  "addr": "240 Terrace Ave",
+  "last": "2025-Oct-7",
+  "built": false
+ },
+ {
+  "keys": [
+   "20102-40.01"
+  ],
+  "units": 28,
+  "stories": 5,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2024-0206"
+  ],
+  "addr": "373 Communipaw Avenue",
+  "last": "2026-Mar-10",
+  "built": false
+ },
+ {
+  "keys": [
+   "10901-65.01",
+   "10901-67.01"
+  ],
+  "units": 2088,
+  "stories": 27,
+  "status": "approved (preliminary approval Nov 25, 2025; final approval still needed)",
+  "cases": [
+   "P2024-0134"
+  ],
+  "addr": "180 Baldwin Avenue",
+  "last": "2025-Nov-25",
+  "built": false,
+  "note": "six 27-story towers in six phases, 2,088 homes, no affordable homes; ~114,000 sq ft of offices (Jersey Digs, Dec 2, 2025)"
+ },
+ {
+  "keys": [
+   "15201-48"
+  ],
+  "units": 4,
+  "stories": 3,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2024-0223"
+  ],
+  "addr": "3 Orchard St",
+  "last": "2026-Mar-31",
+  "built": false
+ },
+ {
+  "keys": [
+   "16301-34"
+  ],
+  "units": 4,
+  "stories": 3,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0134"
+  ],
+  "addr": "391 Fairmount Ave",
+  "last": "2026-Jan-27",
+  "built": false
+ },
+ {
+  "keys": [
+   "2304-25"
+  ],
+  "units": 11,
+  "stories": null,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0073"
+  ],
+  "addr": "569 Palisade Avenue",
+  "last": "2026-Mar-31",
+  "built": false
+ },
+ {
+  "keys": [
+   "17905-10",
+   "17905-13",
+   "17905-14",
+   "17905-15"
+  ],
+  "units": 70,
+  "stories": 6,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0130"
+  ],
+  "addr": "626 Communipaw",
+  "last": "2026-Mar-24",
+  "built": false
+ },
+ {
+  "keys": [
+   "15802-25.01"
+  ],
+  "units": 20,
+  "stories": null,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P23-043"
+  ],
+  "addr": "300 Communipaw Avenue",
+  "last": "2026-Oct-13",
+  "built": false
+ },
+ {
+  "keys": [
+   "9801-7"
+  ],
+  "units": 115,
+  "stories": 8,
+  "status": "approved (news)",
+  "cases": [
+   "P2024-0008"
+  ],
+  "addr": "33 Division Street",
+  "last": "2026-Sep-29",
+  "built": false,
+  "note": "33-39 Division St, 115 rentals, approved unanimously (YIMBY Oct 2026); board record had lot 9803-8, the site is 9801-7"
+ },
+ {
+  "keys": [
+   "21509-3"
+  ],
+  "units": 99,
+  "stories": 8,
+  "status": "approved Jan 13, 2026",
+  "cases": [
+   "P2024-0213"
+  ],
+  "addr": "33 Pacific Avenue",
+  "last": "2026-Jan-13",
+  "built": false,
+  "note": "33 Pacific Ave: 99 homes, 15 affordable; was on 21508-3, an unrelated lot (Jersey Digs, Feb 3, 2026; agreement Bk 9809 Pg 263)"
+ },
+ {
+  "keys": [
+   "29502-39"
+  ],
+  "units": 5,
+  "stories": 3,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0070"
+  ],
+  "addr": "28-30 Winfield Ave",
+  "last": "2026-Jan-13",
+  "built": false
+ },
+ {
+  "keys": [
+   "7104-3"
+  ],
+  "units": 378,
+  "stories": 17,
+  "status": "approved (news)",
+  "cases": [
+   "P2025-0068"
+  ],
+  "addr": "597 Marin Boulevard aka 166 4th Street",
+  "last": "2026-Jul-28",
+  "built": false,
+  "note": "597 Marin Blvd / 166 14th St: 17 stories, 378 homes, 407 hotel rooms, approved (EnerGov, Dec 23, 2026; was 344 homes)"
+ },
+ {
+  "keys": [
+   "2001-2"
+  ],
+  "units": 4,
+  "stories": null,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0113"
+  ],
+  "addr": "208 Thorne Street",
+  "last": "2026-Mar-10",
+  "built": false
+ },
+ {
+  "keys": [
+   "5905-14"
+  ],
+  "units": 3,
+  "stories": null,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0099"
+  ],
+  "addr": "53 Beacon Avenue",
+  "last": "2026-Jul-28",
+  "built": false
+ },
+ {
+  "keys": [
+   "11102-13"
+  ],
+  "units": 4,
+  "stories": null,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0062"
+  ],
+  "addr": "300 3rd Street",
+  "last": "2026-Mar-10",
+  "built": false
+ },
+ {
+  "keys": [
+   "17906-25",
+   "17906-26",
+   "17906-27"
+  ],
+  "units": 36,
+  "stories": null,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2024-0064"
+  ],
+  "addr": "103, 105 & 107 Monticello Avenue",
+  "last": "2026-Mar-24",
+  "built": false
+ },
+ {
+  "keys": [
+   "8001-16",
+   "8001-17",
+   "8001-18",
+   "8001-19",
+   "8001-20",
+   "8001-21",
+   "8001-22",
+   "8001-23"
+  ],
+  "units": 1049,
+  "stories": 47,
+  "status": "approved Jun 9, 2026",
+  "cases": [
+   "P2025-0067"
+  ],
+  "addr": "8-16 Lott Street & 625-639 Newark Avenue",
+  "last": "2026-Jun-9",
+  "built": false,
+  "note": "8-16 Lott St / 625-629 Newark Ave: 1,049 homes, 105 affordable, 26 hotel rooms. $390M construction financing Sep 2026: a $310M senior loan (Affinius; recorded, Bk 21019 Pg 54) and $80M of mezzanine debt; completion expected May 2029. Foundation permit B-26-1570 issued Sep 9, 2026; no record that work has started. Lots 16-23 were consolidated as lot 16.01 (Bk 10010 Pg 995)"
+ },
+ {
+  "keys": [
+   "7302-52",
+   "7302-54",
+   "7302-56"
+  ],
+  "units": 288,
+  "stories": null,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0143"
+  ],
+  "addr": "480 Washington Blvd.",
+  "last": "2026-Feb-10",
+  "built": false
+ },
+ {
+  "keys": [
+   "11606-1"
+  ],
+  "units": 600,
+  "stories": 56,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P2024-0140"
+  ],
+  "addr": "72 Montgomery Street",
+  "last": "2025-Feb-4",
+  "built": false
+ },
+ {
+  "keys": [
+   "14803-1",
+   "14803-74",
+   "14803-75",
+   "14803-76"
+  ],
+  "units": 16,
+  "stories": 5,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P2024-0243",
+   "P2026-0109",
+   "P2026-0110",
+   "P2026-0111",
+   "P2026-0112"
+  ],
+  "addr": "804-810 West Side Avenue",
+  "last": "2026-Nov-10",
+  "built": false,
+  "note": "Nov 10, 2026: four new applications (P2026-0109 to P2026-0112), one 5-story building with 4 homes on each lot, 16 in all, in place of the 32 homes approved in 2025"
+ },
+ {
+  "keys": [
+   "1705-8"
+  ],
+  "units": 4,
+  "stories": 4,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0141"
+  ],
+  "addr": "421 New York Ave",
+  "last": "2026-Jan-13",
+  "built": false
+ },
+ {
+  "keys": [
+   "29301-22",
+   "29301-23",
+   "29301-24",
+   "29301-25"
+  ],
+  "units": 40,
+  "stories": 5,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0160"
+  ],
+  "addr": "89 Ocean Avenue",
+  "last": "2026-Oct-13",
+  "built": false
+ },
+ {
+  "keys": [
+   "14602-30"
+  ],
+  "units": 4,
+  "stories": null,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0150"
+  ],
+  "addr": "202 Plainfield Ave",
+  "last": "2026-Mar-31",
+  "built": false
+ },
+ {
+  "keys": [
+   "12301-2"
+  ],
+  "units": 223,
+  "stories": 18,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P2025-0249"
+  ],
+  "addr": "198 Academy Street",
+  "last": "2026-Jan-27",
+  "built": false
+ },
+ {
+  "keys": [
+   "21501-20.01",
+   "21501-19.01"
+  ],
+  "units": 293,
+  "stories": 10,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2024-0171"
+  ],
+  "addr": "880-900 Garfield Ave",
+  "last": "2026-Jan-27",
+  "built": false
+ },
+ {
+  "keys": [
+   "12001-34",
+   "12001-35"
+  ],
+  "units": 9,
+  "stories": 3,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P2024-0240"
+  ],
+  "addr": "916A & 918 West Side Avenue",
+  "last": "2026-Aug-25",
+  "built": false
+ },
+ {
+  "keys": [
+   "2003-29"
+  ],
+  "units": 5,
+  "stories": 3,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0166"
+  ],
+  "addr": "186 Terrace Avenue",
+  "last": "2026-Mar-31",
+  "built": false
+ },
+ {
+  "keys": [
+   "18301-67"
+  ],
+  "units": 38,
+  "stories": null,
+  "status": "approved",
+  "cases": [
+   "P2024-0212"
+  ],
+  "addr": "792 Communipaw Ave",
+  "last": "2026-Mar-31",
+  "built": false,
+  "note": "approved by the Planning Board March 31, 2026 (Jersey Digs, Apr 21, 2026): 38 homes, 4 affordable, five stories"
+ },
+ {
+  "keys": [
+   "18406-19"
+  ],
+  "units": 30,
+  "stories": null,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P2025-0032"
+  ],
+  "addr": "662 Communipaw Ave",
+  "last": "2026-Jul-14",
+  "built": false
+ },
+ {
+  "keys": [
+   "24001-2"
+  ],
+  "units": 14,
+  "stories": null,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0226"
+  ],
+  "addr": "183 Bayview Ave",
+  "last": "2026-Mar-31",
+  "built": false
+ },
+ {
+  "keys": [
+   "15201-47"
+  ],
+  "units": 3,
+  "stories": 3,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0196"
+  ],
+  "addr": "7 Orchard St",
+  "last": "2026-May-12",
+  "built": false
+ },
+ {
+  "keys": [
+   "10601-43",
+   "10601-44",
+   "10601-45",
+   "10601-46",
+   "10601-47",
+   "10601-48"
+  ],
+  "units": 791,
+  "stories": null,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0129"
+  ],
+  "addr": "2859-2873 Kennedy Blvd",
+  "last": "2026-Apr-14",
+  "built": false,
+  "note": "791 homes approved; an 840-home, 55-story application is on hold since Dec 18, 2026"
+ },
+ {
+  "keys": [
+   "12901-29"
+  ],
+  "units": 4,
+  "stories": 4,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0008"
+  ],
+  "addr": "68 Wayne St",
+  "last": "2026-Apr-14",
+  "built": false
+ },
+ {
+  "keys": [
+   "12901-28"
+  ],
+  "units": 4,
+  "stories": 4,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0009"
+  ],
+  "addr": "66 Wayne St",
+  "last": "2026-Apr-14",
+  "built": false
+ },
+ {
+  "keys": [
+   "11106-4"
+  ],
+  "units": 4,
+  "stories": null,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0190"
+  ],
+  "addr": "311 Third St",
+  "last": "2026-May-12",
+  "built": false
+ },
+ {
+  "keys": [
+   "11108-41"
+  ],
+  "units": 4,
+  "stories": null,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0191"
+  ],
+  "addr": "44 Coles St",
+  "last": "2026-May-12",
+  "built": false
+ },
+ {
+  "keys": [
+   "17202-1.01"
+  ],
+  "units": 70,
+  "stories": 6,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0176"
+  ],
+  "addr": "723 Grand St",
+  "last": "2026-May-12",
+  "built": false
+ },
+ {
+  "keys": [
+   "14601-7.01"
+  ],
+  "units": 4,
+  "stories": 3,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0172"
+  ],
+  "addr": "219 Freeman Ave",
+  "last": "2026-Aug-25",
+  "built": false
+ },
+ {
+  "keys": [
+   "11405-6"
+  ],
+  "units": 28,
+  "stories": 7,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2023-0085",
+   "P2025-0163"
+  ],
+  "addr": "155 Newark Avenue",
+  "last": "2026-Apr-14",
+  "built": false
+ },
+ {
+  "keys": [
+   "17402-15"
+  ],
+  "units": 6,
+  "stories": 4,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P2025-0138"
+  ],
+  "addr": "292 Van Horne",
+  "last": "2026-Sep-29",
+  "built": false
+ },
+ {
+  "keys": [
+   "9605-4"
+  ],
+  "units": 696,
+  "stories": 42,
+  "status": "pending; carried to Feb 9, 2027",
+  "cases": [
+   "P2025-0169"
+  ],
+  "addr": "506 Summit Avenue",
+  "last": "2026-Dec-8",
+  "built": false,
+  "pending": true,
+  "note": "696 homes; a court has barred the board from considering the parts that use city land on West St (Nov 2026, preliminary). Valued at the zoning estimate"
+ },
+ {
+  "keys": [
+   "7904-5",
+   "7904-6",
+   "7904-7",
+   "7904-8.01",
+   "7904-9",
+   "7904-10",
+   "7904-11"
+  ],
+  "units": 1517,
+  "stories": 47,
+  "status": "approved Aug 11, 2026",
+  "cases": [
+   "P2025-0133"
+  ],
+  "addr": "547-559 Summit Avenue, 594 Pavonia Avenue, 9-11 Van Reipen Avenue",
+  "last": "2026-Aug-11",
+  "built": false,
+  "note": "Homestead Market, 547-559 Summit Ave: 863 + 654 homes. Was on block 7905 (Van Reipen houses); the lots are in 7904 (Namdar redevelopment agreement, Bk 10029 Pg 75)"
+ },
+ {
+  "keys": [
+   "29301-14"
+  ],
+  "units": 4,
+  "stories": null,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P2025-0017"
+  ],
+  "addr": "115 Neptune Avenue",
+  "last": "2026-Jul-14",
+  "built": false
+ },
+ {
+  "keys": [
+   "29301-13"
+  ],
+  "units": 4,
+  "stories": null,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P2025-0018"
+  ],
+  "addr": "117 Neptune Avenue",
+  "last": "2026-Jul-14",
+  "built": false
+ },
+ {
+  "keys": [
+   "2904-18"
+  ],
+  "units": 4,
+  "stories": 4,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0239"
+  ],
+  "addr": "197 Webster Ave",
+  "last": "2026-Aug-25",
+  "built": false
+ },
+ {
+  "keys": [
+   "2904-17"
+  ],
+  "units": 4,
+  "stories": 4,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P2025-0240"
+  ],
+  "addr": "198 Webster Ave",
+  "last": "2026-Aug-25",
+  "built": false
+ },
+ {
+  "keys": [
+   "16703-9"
+  ],
+  "units": 15,
+  "stories": 4,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P2026-0051",
+   "P2023-0044"
+  ],
+  "addr": "35 Fairview Avenue",
+  "last": "2026-May-12",
+  "built": false,
+  "note": "approval and extension are both on 16703-9 (Dec 23, 2026)"
+ },
+ {
+  "keys": [
+   "6601-36"
+  ],
+  "units": 3,
+  "stories": null,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0242"
+  ],
+  "addr": "676 Summit Avenue",
+  "last": "2026-Jul-14",
+  "built": false
+ },
+ {
+  "keys": [
+   "10103-1",
+   "10103-10",
+   "10103-2",
+   "10103-3",
+   "10103-4",
+   "10103-5",
+   "10103-6",
+   "10103-7",
+   "10103-8",
+   "10103-9"
+  ],
+  "units": 38,
+  "stories": 6,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0228"
+  ],
+  "addr": "468-480 Manila Avenue",
+  "last": "2026-Aug-11",
+  "built": false
+ },
+ {
+  "keys": [
+   "4902-1"
+  ],
+  "units": 9,
+  "stories": 2,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0186"
+  ],
+  "addr": "130 Central Ave",
+  "last": "2026-Aug-25",
+  "built": false
+ },
+ {
+  "keys": [
+   "28001-22",
+   "28001-23"
+  ],
+  "units": 17,
+  "stories": 5,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P2025-0253"
+  ],
+  "addr": "1721 Kennedy Boulevard",
+  "last": "2026-Sep-8",
+  "built": false
+ },
+ {
+  "keys": [
+   "20704-1",
+   "20704-2"
+  ],
+  "units": 312,
+  "stories": 6,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2024-0051",
+   "P2026-0025"
+  ],
+  "addr": "100 Water Street 151 Yale Avenue, also known as 135 Yale Avenue, and 165 Yale Av",
+  "last": "2026-Aug-25",
+  "built": false
+ },
+ {
+  "keys": [
+   "12309-3.01"
+  ],
+  "units": 69,
+  "stories": 8,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P2023-0064",
+   "P2025-0257"
+  ],
+  "addr": "147 Academy Street",
+  "last": "2026-Aug-11",
+  "built": false
+ },
+ {
+  "keys": [
+   "6502-13.02"
+  ],
+  "units": 1454,
+  "stories": null,
+  "status": "pending; carried to Jan 26, 2027",
+  "cases": [
+   "P2025-0244"
+  ],
+  "addr": "3000 Kennedy blvd",
+  "last": "2026-Oct-5",
+  "built": false,
+  "note": "Two towers, 710 + 744 = 1,454 homes, 146 affordable. Namdar was named redeveloper about Jun 2026; the Planning Board has carried the case since June (Dec 8, 2026 agenda). Valued at the zoning estimate",
+  "pending": true
+ },
+ {
+  "keys": [
+   "12704-14"
+  ],
+  "units": 15,
+  "stories": null,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2024-0244"
+  ],
+  "addr": "167-169 Newark Ave",
+  "last": "2026-Jul-14",
+  "built": false
+ },
+ {
+  "keys": [
+   "14704-34.01"
+  ],
+  "units": 4,
+  "stories": 3,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P2026-0049"
+  ],
+  "addr": "206 Olean Avenue",
+  "last": "2026-Aug-25",
+  "built": false
+ },
+ {
+  "keys": [
+   "24103-20"
+  ],
+  "units": 4,
+  "stories": null,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P2025-0270"
+  ],
+  "addr": "35 Wegman Parkway Block 24103, Lot 20",
+  "last": "2026-Oct-13",
+  "built": false
+ },
+ {
+  "keys": [
+   "12303-7"
+  ],
+  "units": 14,
+  "stories": 5,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2025-0161"
+  ],
+  "addr": "146 Academy Street",
+  "last": "2026-Sep-29",
+  "built": false,
+  "note": "14 homes"
+ },
+ {
+  "keys": [
+   "3801-26"
+  ],
+  "units": 16,
+  "stories": 3,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P2024-0198"
+  ],
+  "addr": "300 Central Avenue",
+  "last": "2026-Sep-29",
+  "built": false
+ },
+ {
+  "keys": [
+   "14106-38"
+  ],
+  "units": 4,
+  "stories": null,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P2025-0255"
+  ],
+  "addr": "26 Bright St",
+  "last": "2026-Sep-29",
+  "built": false
+ },
+ {
+  "keys": [
+   "17101-40",
+   "17101-41"
+  ],
+  "units": 44,
+  "stories": null,
+  "status": "approved (tax roll lists proposed building)",
+  "cases": [
+   "P2025-0214"
+  ],
+  "addr": "714-716 Grand Street",
+  "last": "2026-Aug-11",
+  "built": false
+ },
+ {
+  "keys": [
+   "10601-21"
+  ],
+  "units": 4,
+  "stories": null,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2024-0195"
+  ],
+  "addr": "74 Tonnele Avenue",
+  "last": "2026-Aug-11",
+  "built": false
+ },
+ {
+  "keys": [
+   "10502-15",
+   "10502-16",
+   "10502-17",
+   "10502-18"
+  ],
+  "units": 151,
+  "stories": 14,
+  "status": "prior approval (extension/amendment)",
+  "cases": [
+   "P2023-0111"
+  ],
+  "addr": "232 - 238 Sip Ave",
+  "last": "2026-Aug-25",
+  "built": false
+ },
+ {
+  "keys": [
+   "7105-1",
+   "7105-2",
+   "7105-3"
+  ],
+  "units": 264,
+  "stories": 16,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2024-0019",
+   "P2025-0235"
+  ],
+  "addr": "248 Erie St and 209-215 15th Street",
+  "last": "2026-Sep-8",
+  "built": false
+ },
+ {
+  "keys": [
+   "5902-39"
+  ],
+  "units": 4,
+  "stories": 4,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P2026-0077"
+  ],
+  "addr": "34 Laidlaw Ave",
+  "last": "2026-Oct-13",
+  "built": false
+ },
+ {
+  "keys": [
+   "19903-11"
+  ],
+  "units": 96,
+  "stories": 5,
+  "status": "approved Oct 13, 2026",
+  "cases": [
+   "P2026-0063"
+  ],
+  "addr": "176 Halladay Street",
+  "last": "2026-Oct-13",
+  "built": false,
+  "note": "96 homes, 10 affordable (Jersey Digs)"
+ },
+ {
+  "keys": [
+   "20102-36",
+   "20102-37"
+  ],
+  "units": 18,
+  "stories": 5,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P22-129"
+  ],
+  "addr": "385-387 Communipaw Avenue",
+  "last": "2024-May-7",
+  "built": false
+ },
+ {
+  "keys": [
+   "2305-44"
+  ],
+  "units": 4,
+  "stories": 4,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2023-0105"
+  ],
+  "addr": "511 Palisade Avenue",
+  "last": "2024-May-21",
+  "built": false
+ },
+ {
+  "keys": [
+   "29504-36"
+  ],
+  "units": 17,
+  "stories": 3,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P23-0094"
+  ],
+  "addr": "40 Lembeck Avenue",
+  "last": "2024-May-7",
+  "built": false
+ },
+ {
+  "keys": [
+   "12204-14",
+   "12204-15"
+  ],
+  "units": 60,
+  "stories": 10,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2023-0109"
+  ],
+  "addr": "216 Academy Street",
+  "last": "2024-Apr-16",
+  "built": false
+ },
+ {
+  "keys": [
+   "5902-20"
+  ],
+  "units": 16,
+  "stories": null,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2023-0075"
+  ],
+  "addr": "197 Palisade Avenue",
+  "last": "2024-Apr-16",
+  "built": true
+ },
+ {
+  "keys": [
+   "7905-14"
+  ],
+  "units": 4,
+  "stories": 4,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2023-0080"
+  ],
+  "addr": "47 Van Reipen Avenue",
+  "last": "2024-May-21",
+  "built": false
+ },
+ {
+  "keys": [
+   "7902-51.01"
+  ],
+  "units": 45,
+  "stories": null,
+  "status": "approved; built 2026",
+  "cases": [
+   "P2023-0095"
+  ],
+  "addr": "42-46 Cottage Street",
+  "last": "2024-Jun-11",
+  "built": true,
+  "note": "42-46 Cottage St, 45 homes: electrical temporary-occupancy inspection passed Nov 2026"
+ },
+ {
+  "keys": [
+   "10601-20"
+  ],
+  "units": 7,
+  "stories": null,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2023-0035"
+  ],
+  "addr": "72 Tonnele Avenue",
+  "last": "2024-Jun-25",
+  "built": false
+ },
+ {
+  "keys": [
+   "23405-25"
+  ],
+  "units": 12,
+  "stories": null,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2023-0060"
+  ],
+  "addr": "269 MLK Drive",
+  "last": "2024-Aug-6",
+  "built": true
+ },
+ {
+  "keys": [
+   "19003-10"
+  ],
+  "units": 10,
+  "stories": 6,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2023-0009"
+  ],
+  "addr": "85-87 Monitor Street",
+  "last": "2024-Aug-20",
+  "built": false
+ },
+ {
+  "keys": [
+   "14205-9"
+  ],
+  "units": 6,
+  "stories": 5,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2023-0039"
+  ],
+  "addr": "215 Van Vorst St",
+  "last": "2024-Sep-10",
+  "built": false
+ },
+ {
+  "keys": [
+   "7302-3.15"
+  ],
+  "units": 355,
+  "stories": 41,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2023-0056"
+  ],
+  "addr": "44 Park Lane North",
+  "last": "2024-Aug-6",
+  "built": false
+ },
+ {
+  "keys": [
+   "10803-23"
+  ],
+  "units": 709,
+  "stories": 25,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2023-0073"
+  ],
+  "addr": "438 Summit Avenue",
+  "last": "2024-Jun-25",
+  "built": false
+ },
+ {
+  "keys": [
+   "3001-10"
+  ],
+  "units": 4,
+  "stories": 4,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2023-0015"
+  ],
+  "addr": "485 Palisade Avenue",
+  "last": "2024-Aug-6",
+  "built": false
+ },
+ {
+  "keys": [
+   "6304-29",
+   "6304-30",
+   "6304-31",
+   "6304-32"
+  ],
+  "units": 53,
+  "stories": 8,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2023-0071"
+  ],
+  "addr": "76-82 Liberty Avenue",
+  "last": "2024-Sep-10",
+  "built": false,
+  "note": "all four lots of 76-82 Liberty Ave (agenda, Jul 9, 2024)"
+ },
+ {
+  "keys": [
+   "1705-26"
+  ],
+  "units": 3,
+  "stories": 4,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2023-0089"
+  ],
+  "addr": "387 New York Ave",
+  "last": "2024-Aug-20",
+  "built": false
+ },
+ {
+  "keys": [
+   "2802-2"
+  ],
+  "units": 6,
+  "stories": 3,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2024-0072"
+  ],
+  "addr": "982 Summit Avenue",
+  "last": "2024-Aug-20",
+  "built": false
+ },
+ {
+  "keys": [
+   "27004-46"
+  ],
+  "units": 12,
+  "stories": 3,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P2023-0084"
+  ],
+  "addr": "296 Old Bergen Rd",
+  "last": "2024-Jul-23",
+  "built": false
+ },
+ {
+  "keys": [
+   "2203-2.01"
+  ],
+  "units": 4,
+  "stories": null,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2024-0052"
+  ],
+  "addr": "192 Cambridge Avenue",
+  "last": "2024-Aug-20",
+  "built": false
+ },
+ {
+  "keys": [
+   "17905-24",
+   "17905-25"
+  ],
+  "units": 69,
+  "stories": null,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P23-044"
+  ],
+  "addr": "604-606 Communipaw Avenue",
+  "last": "2024-Sep-24",
+  "built": false
+ },
+ {
+  "keys": [
+   "17504-16"
+  ],
+  "units": 8,
+  "stories": 5,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2024-0026"
+  ],
+  "addr": "306 Johnston Avenue",
+  "last": "2024-Aug-20",
+  "built": false,
+  "note": "306 Johnston Ave is 17504-16; 1704-16 is 611 Palisade Ave"
+ },
+ {
+  "keys": [
+   "2605-1"
+  ],
+  "units": 10,
+  "stories": 4,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2024-0071"
+  ],
+  "addr": "3438 John F Kennedy Boulevard",
+  "last": "2024-Aug-20",
+  "built": false
+ },
+ {
+  "keys": [
+   "8304-32"
+  ],
+  "units": 14,
+  "stories": 5,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2023-0026"
+  ],
+  "addr": "81 Palisade Avenue",
+  "last": "2024-Oct-8",
+  "built": false
+ },
+ {
+  "keys": [
+   "1703-35"
+  ],
+  "units": 4,
+  "stories": null,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P2024-0123"
+  ],
+  "addr": "457 Ogden Ave",
+  "last": "2024-Nov-12",
+  "built": false
+ },
+ {
+  "keys": [
+   "13902-25"
+  ],
+  "units": 4,
+  "stories": 4,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P22-061"
+  ],
+  "addr": "88 Bright Street",
+  "last": "2024-Nov-12",
+  "built": false
+ },
+ {
+  "keys": [
+   "22604-24"
+  ],
+  "units": 18,
+  "stories": 5,
+  "status": "approved (action agenda)",
+  "cases": [
+   "P23-109"
+  ],
+  "addr": "314-316 Martin Luther King Drive",
+  "last": "2024-Nov-12",
+  "built": false
+ },
+ {
+  "keys": [
+   "7101-1"
+  ],
+  "units": 561,
+  "stories": 24,
+  "status": "approved (news)",
+  "cases": [
+   "P2025-0184",
+   "P2025-0185"
+  ],
+  "addr": "235 16th St (Holland Gardens)",
+  "last": "2026-Jul-28",
+  "built": false,
+  "note": "Housing Authority with WinnDevelopment: 753 homes (621 in a 24-story building, 132 in an 8-story building with a library), approved Jul 28, 2026 (Jersey Digs; New York YIMBY). It replaces the 192 public-housing homes one for one; the tax list shows 0 homes on the lot, so the model counts the net gain of 561."
+ },
+ {
+  "keys": [
+   "10901-117",
+   "10901-113",
+   "10901-134"
+  ],
+  "units": 39,
+  "stories": 3,
+  "status": "approved, conditions pending (EnerGov, Dec 23, 2026)",
+  "cases": [
+   "P2025-0101",
+   "P2025-0102"
+  ],
+  "addr": "455 3rd St",
+  "last": "2026-Jan-27",
+  "built": false,
+  "note": "three buildings on a subdivided lot: 26 homes (affordable housing overlay), 3 homes, and 5 townhouses with 10 homes"
+ },
+ {
+  "keys": [
+   "23501-35",
+   "23501-36"
+  ],
+  "units": 17,
+  "stories": null,
+  "status": "pending: application filed, no decision (EnerGov, Dec 23, 2026)",
+  "cases": [
+   "P2026-0026"
+  ],
+  "addr": "13 Bostwick Ave",
+  "last": "2026-Dec-8",
+  "built": false,
+  "note": "17 homes (2 affordable), affordable housing overlay",
+  "pending": true
+ },
+ {
+  "keys": [
+   "10202-9"
+  ],
+  "units": 11,
+  "stories": 3,
+  "status": "pending: application filed, no decision (EnerGov, Dec 23, 2026)",
+  "cases": [
+   "P2026-0048"
+  ],
+  "addr": "126 Logan Ave",
+  "last": "2026-Dec-8",
+  "built": false,
+  "note": "11 homes (1 affordable), affordable housing overlay",
+  "pending": true
+ },
+ {
+  "keys": [
+   "4601-37"
+  ],
+  "units": 7,
+  "stories": 3,
+  "status": "approved (city case records (EnerGov, Dec 2026))",
+  "cases": [
+   "P2026-0009"
+  ],
+  "addr": "179 Liberty Ave",
+  "last": "2026-Oct-27",
+  "built": false,
+  "note": "7 homes"
+ },
+ {
+  "keys": [
+   "2103-25"
+  ],
+  "units": 4,
+  "stories": 3,
+  "status": "heard; outcome not in files (likely approved)",
+  "cases": [
+   "P2026-0098"
+  ],
+  "addr": "184 South St",
+  "last": "2026-Dec-8",
+  "built": false,
+  "note": "4 homes plus an ADU"
+ },
+ {
+  "keys": [
+   "10704-38.01"
+  ],
+  "units": 190,
+  "stories": 31,
+  "status": "approved Sep 23, 2025; amendment heard Oct 27, 2026",
+  "cases": [
+   "P2025-0019",
+   "P2026-0087"
+  ],
+  "addr": "54 Jones Street",
+  "last": "2026-Oct-27",
+  "built": false,
+  "note": "190 homes, 21 affordable (agreement, Bk 10028 Pg 805). The Oct 27, 2026 agenda calls it approved; the amendment adds a mezzanine and one story"
+ },
+ {
+  "keys": [
+   "9802-34"
+  ],
+  "units": 31,
+  "stories": 8,
+  "status": "approved (EnerGov, Dec 23, 2026)",
+  "cases": [
+   "P2024-0082"
+  ],
+  "addr": "388 7th St",
+  "last": "2024",
+  "built": false,
+  "note": "filed Apr 24, 2024"
+ },
+ {
+  "keys": [
+   "9606-41",
+   "9606-42"
+  ],
+  "units": 30,
+  "stories": 6,
+  "status": "approved (EnerGov, Dec 23, 2026)",
+  "cases": [
+   "P23-085"
+  ],
+  "addr": "549-551 Pavonia Ave",
+  "last": "2023",
+  "built": false,
+  "note": "filed Apr 18, 2023; 4 homes there now"
+ },
+ {
+  "keys": [
+   "9706-12"
+  ],
+  "units": 20,
+  "stories": 6,
+  "status": "approved (EnerGov, Dec 23, 2026)",
+  "cases": [
+   "P2024-0203"
+  ],
+  "addr": "475 Newark Ave",
+  "last": "2024",
+  "built": false,
+  "note": "20 homes; filed Oct 31, 2024"
+ },
+ {
+  "keys": [
+   "14906-20"
+  ],
+  "units": 6,
+  "stories": 4,
+  "status": "approved (EnerGov, Dec 23, 2026)",
+  "cases": [
+   "Z2023-0024"
+  ],
+  "addr": "2624 Kennedy Blvd",
+  "last": "2023",
+  "built": false,
+  "note": "Zoning Board; filed Dec 7, 2023"
+ }
+]

@@ -1,0 +1,12 @@
+list_name,pilot_2025,lot,street,method,confidence,lot_address,decision
+272 GROVE ST,362233.04,,GROVE ST,none,,,not used: no match
+33 PARK AVE,1053821.06,17001-13,PARK ST,exact,high,33 PARK ST.,not used: suffix differs
+20 RIVER COURT WEST URBAN R,459355.75,7302-34,RIVER CT,fuzzy exact,medium,20 RIVER COURT,not used: suffix differs
+70 COLUMBUS,1816589.35,13003-1,COLUMBUS DR,exact,high,50 COLUMBUS DR.,used
+284 NORTH U.R.,1855364.33,602-1,NORTH ST,near,medium,282 NORTH ST.,not used: not exact
+475 CLAREMONT,218034.6,21701-10,CLAREMONT AVE,near,medium,481 CLAREMONT AVE.(REAR),not used: not exact
+68 ERIE ST,112482.69,11303-1,ERIE ST,near,medium,72 ERIE ST.,not used: not exact
+77 HUDSON ST U.R.,6326932.25,14506-1,HUDSON ST,exact,high,70 GREENE ST.,lot already matched to 70 GREENE
+360 NINTH STREET,302007.58,,9TH ST,none,,,not used: no match
+205 BALDWIN AVE,54130.15,10803-32,BALDWIN AVE,near,medium,203 BALDWIN AVE.,not used: not exact
+45-51 MLK UR,4280.28,26406-20,MLK DR,exact,high,45 M.L. KING DRIVE,not used: lot has no PILOT / abated part
